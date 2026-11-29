@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "generatedAt": "2026-11-28T16:22:40+09:00",
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T16:19:46+09:00",
   "coverage": "최근 24시간 발표 중심",
   "sections": [
     {
@@ -8,63 +8,64 @@
       "title": "정치 및 정부",
       "items": [
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "tag": "",
           "korea": false,
-          "title": "헝가리, 신임 검찰 차장 임명",
+          "title": "데브레첸대 인공지능 학부 전공 신설 지원",
           "bullets": [
             {
-              "text": "버커 언드라시 대통령이 야구스틴 터마시를 12월 7일부로 임기 제한 없이 검찰 차장에 임명.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261127/kinevezte-a-legfobb-ugyesz-uj-helyetteset-baka-andras-879808",
-              "date": "2026-11-27"
-            }
-          ],
-          "sources": [
-            {
-              "source": "444",
-              "url": "https://444.hu/2026/11/27/baka-andras-kinevezte-a-legfobb-ugyesz-helyetteset",
-              "date": "2026-11-27"
+              "text": "과학기술부 장관, 헝가리 첫 인공지능 학부 전공 신설을 위한 데브레첸대 신청 지지서에 서명.",
+              "source": "Telex",
+              "url": "https://telex.hu/belfold/2026/11/28/mesterseges-intelligencia-alapszak-debrecen-tanacs-zoltan-bejelentes",
+              "date": "2026-11-28"
             }
           ]
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "tag": "",
           "korea": false,
-          "title": "부다페스트 시의회, 시청 인력 감축 의결",
+          "title": "헝가리 기독민주국민당 신임 대표 선출",
           "bullets": [
             {
-              "text": "부다페스트 시의회가 인건비 10억 포린트 절감을 위해 2027년 3월 1일까지 시청 직원 65명 감축 의결.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261127/tomeges-leepites-egymilliardos-vagas-jon-budapesten-de-uj-kedvezmenyt-kapnanak-a-nyugdijasok-879790",
-              "date": "2026-11-27"
+              "text": "야당 기독민주국민당(KDNP), 23년간 당을 이끈 셈옌 졸트의 후임으로 레트바리 벤체 선출.",
+              "source": "Telex",
+              "url": "https://telex.hu/belfold/2026/11/28/kdnp-uj-elnok-retvari-bence-semjen-zsolt-orokseg",
+              "date": "2026-11-28"
             }
           ],
           "sources": [
             {
-              "source": "Magyar Nemzet",
-              "url": "https://magyarnemzet.hu/belfold/2026/11/karacsony-gergely-mikulas-sapkaban-bohockodott-miutan-dontottek-a-kirugasokrol",
-              "date": "2026-11-27"
+              "source": "HírTV",
+              "url": "https://hirtv.origo.hu/ahirtvhirei/2026/11/23-ev-utan-uj-elnoke-van-a-kdnp-nek",
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 감사원, 대학재단 조달 10건 심사 요청",
+          "bullets": [
+            {
+              "text": "감사원, 케치케메트 노이만 야노시대 재단과 관계사의 조달 절차 누락 의혹 10건에 대해 심사 요청.",
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/28/kecskemet-alapitvany-allami-szamvevoszek-mnb-ugy-kozbeszerzes-szabalytalansag-matolcsy-adam-raw-development",
+              "date": "2026-11-28"
             },
             {
-              "source": "24.hu",
-              "url": "https://24.hu/belfold/2026/11/27/leepites-budapest-fopolgarmesteri-hivatal/",
-              "date": "2026-11-27"
+              "text": "감사원은 12월 상반기 최종 보고서 공개를 예상하며, 위법 여부는 공공조달심판위원회에서 판단.",
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/28/kecskemet-alapitvany-allami-szamvevoszek-mnb-ugy-kozbeszerzes-szabalytalansag-matolcsy-adam-raw-development",
+              "date": "2026-11-28"
             }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "tag": "[EU–헝가리]",
-          "korea": false,
-          "title": "EU 정상회의 장기예산 합의 불발",
-          "bullets": [
+          ],
+          "sources": [
             {
-              "text": "EU 정상회의에서 2028~2034년 예산 합의가 불발되며 우크라이나 추가 대출안도 12월 재논의 예정.",
-              "source": "AP",
-              "url": "https://apnews.com/article/europe-budget-ukraine-2028-summit-costa-fd025046850b824b2e62def18408c6b6",
-              "date": "2026-11-27"
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261128/kozbeszerzesek-megkeruleset-gyanitja-az-allami-szamvevoszek-a-kecskemeti-egyetemi-alapitvanynal-879882",
+              "date": "2026-11-28"
             }
           ]
         }
@@ -75,72 +76,93 @@
       "title": "경제 및 산업",
       "items": [
         {
-          "date": "2026-11-26",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리 농업부, 농업보조금 개편 구상",
+          "date": "2026-11-28",
+          "tag": "[한국기업]",
+          "korea": true,
+          "title": "삼성SDI 괴드 공장 방음벽 설치 완료",
           "bullets": [
             {
-              "text": "농업부가 2028년 시작하는 보조금 주기부터 지속가능한 개발 사업에 지원을 집중하는 구상 제시.",
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/27/agrar-es-elelmiszergazdalkodasert-felelos-miniszterium-bona-szabolcs-afa-ukran-kukorica-atalakitas-mezogazdasag-jovoje-karterites",
-              "date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "tag": "",
-          "korea": false,
-          "title": "S&P, 헝가리 국가신용등급 전망 상향",
-          "bullets": [
-            {
-              "text": "S&P가 헝가리 장기 국가신용등급 BBB−를 유지하고 전망을 부정적에서 안정적으로 상향.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261127/meg-egy-ajandekot-kapott-magyarorszag-ujabb-hitelminosito-javitott-a-kilatasunkon-879822",
-              "date": "2026-11-27"
+              "text": "삼성SDI, 괴드 배터리 공장의 습식 가스 세정설비에 다층 방음벽 설치 완료.",
+              "source": "Hello Göd",
+              "url": "https://hellogod.hu/cikk/befejezodott-egy-zajvedelmi-beruhazas-a-samsungnal",
+              "date": "2026-11-28"
             }
           ],
           "sources": [
             {
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/27/s-p-global-ratings-negativrol-stabilra-magyar-allamados-osztalyzat-kilatasat",
-              "date": "2026-11-27"
+              "source": "Infostart",
+              "url": "https://infostart.hu/gazdasag/2026/11/28/hatalmas-falat-epitett-a-godi-samsung",
+              "date": "2026-11-28"
             }
           ]
         },
         {
-          "date": "2026-11-27",
-          "tag": "[세제]",
+          "date": "2026-11-28",
+          "tag": "[EU–헝가리]",
           "korea": false,
-          "title": "헝가리 상업협회, 사업용 자산 과세 제외 요청",
+          "title": "헝가리 재무부, EU와 재정 경로 협의",
           "bullets": [
             {
-              "text": "헝가리 전국상업협회가 국내 소매업의 경쟁력 저하를 우려해 대통령에게 사업용 자산의 부유세 제외를 요청.",
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/vagyonado-koztarsasagi-elnok-ne-irja-ala-mnksz-leepites",
-              "date": "2026-11-27"
+              "text": "재무부, EU 집행위의 과도적자 절차 강화 제안에 대응해 중기 재정 경로를 집행위와 협의 중이라고 발표.",
+              "source": "Index",
+              "url": "https://index.hu/gazdasag/2026/11/28/penzugyminiszterium-koltsegvetes-fiskalis-palya-europai-bizottsag/",
+              "date": "2026-11-28"
             }
           ],
           "sources": [
             {
-              "source": "Origo",
-              "url": "https://www.origo.hu/gazdasag/2026/11/vagyonado-mnksz-allamfo",
-              "date": "2026-11-27"
+              "source": "Pénzcentrum",
+              "url": "https://www.penzcentrum.hu/gazdasag/20261128/szigoritana-a-magyar-tulzottdeficit-eljarason-az-unios-bizottsag-azonnal-reagalt-a-penzugyminiszterium-1209852",
+              "date": "2026-11-28"
             }
           ]
         },
         {
-          "date": "2026-11-27",
+          "date": "2026-11-28",
           "tag": "",
           "korea": false,
-          "title": "헝가리 부동산그룹 인도테크 대표 교체",
+          "title": "괴될뢰 의약품 원료공장 공사 중단 합의",
           "bullets": [
             {
-              "text": "헝가리 부동산그룹 인도테크가 2027년 1월 하크코바치 터마시 신임 대표 취임 계획을 발표.",
-              "source": "444",
-              "url": "https://444.hu/2026/11/27/jellinek-daniel-visszavonul-cegcsoportja-vezetesetol",
-              "date": "2026-11-27"
+              "text": "홍젠 바이오테크(Hongene Biotech), 부지 토공 완료 후 독립 전문가의 환경영향평가서 검토가 끝날 때까지 공사 중단에 합의.",
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/28/godollo-gyogyszergyar-civil-tiltakozas",
+              "date": "2026-11-28"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Budapest Környéke",
+              "url": "https://budapestkornyeke.hu/tuntetes-godollon-a-hongene-gyar-ellen-a-tiszas-orszaggyulesi-kepviselo-laszlo-endre-marton-bejelentette-hogy-elmarad-a-demonstracio/",
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 재무장관, 2027년 지출 절감 구상",
+          "bullets": [
+            {
+              "text": "재무장관, 사업권 계약 재검토·해지로 2,460억 포린트 등 2027년 총 1조 포린트 이상 절감 목표 제시.",
+              "source": "Economx",
+              "url": "https://www.economx.hu/magyar-gazdasag/2026/11/28/karman-andras-hol-sporolna-ezermilliardot-koltsegvetes/",
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 전자영수증 단말기 초기 보급",
+          "bullets": [
+            {
+              "text": "로렐, 국세관세청의 전자영수증 단말기 판매 허가를 받아 시범 매장 설치를 마치고 소형 점포 도입 추진.",
+              "source": "Infostart",
+              "url": "https://infostart.hu/belfold/2026/11/28/bessenyei-attila-jovo-ev-kozepetol-mar-orszagos-lancoknal-is-eltunhetnek-a-papir-alapu-nyugtak",
+              "date": "2026-11-28"
             }
           ]
         }
@@ -151,57 +173,43 @@
       "title": "EU 경제통상 이슈",
       "items": [
         {
-          "date": "2026-11-27",
-          "tag": "[한–EU]",
-          "korea": true,
-          "title": "한국 완성차업계, EU 산업가속화법 대응 요청",
-          "bullets": [
-            {
-              "text": "완성차업계가 대한상의 회의에서 EU 역내산 우대 입법에 대응해 정부에 EU와의 협의 강화 요청.",
-              "source": "머니투데이",
-              "url": "https://www.mt.co.kr/industry/2026/11/27/2026112707562186126",
-              "date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
-          "tag": "[무역구제]",
-          "korea": false,
-          "title": "EU, 중국·싱가포르산 항공연료 반덤핑 조사",
-          "bullets": [
-            {
-              "text": "EU 집행위가 중국·싱가포르산 지속가능항공연료(SAF)의 덤핑 및 역내 산업 피해 여부 조사 개시.",
-              "source": "Transport Online",
-              "url": "https://www.transport-online.nl/146419/95-procent-chinese-saf-export-gaat-naar-europa-eu-start-antidumpingonderzoek/",
-              "date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-27",
+          "date": "2026-11-26",
           "tag": "[통상]",
           "korea": false,
-          "title": "EU 이사회, 미국과 통상 현안 협의 예고",
+          "title": "EU·CPTPP 공급망 조기경보망 출범",
           "bullets": [
             {
-              "text": "EU 이사회가 11월 30일 통상장관회의에서 미국 무역대표와 화상으로 EU·미국 통상 현안을 논의할 예정.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/media-advisory-foreign-affairs-council-trade-of-30-november-2026/",
+              "text": "EU와 CPTPP 12개국, 하노이 무역투자 대화에서 공급망 교란 위험을 공유할 조기경보망 출범.",
+              "source": "2eu.brussels",
+              "url": "https://2eu.brussels/en/news/eu-and-12-cptpp-countries-launch-early-warning-network-to-anticipate-supply-chain-disruptions",
               "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-27",
-          "tag": "[에너지]",
+          "date": "2026-11-26",
+          "tag": "",
           "korea": false,
-          "title": "유럽투자은행·유니크레디트 풍력금융 협약",
+          "title": "유럽이사회, 차기 유럽중앙은행 총재 후보 지명",
           "bullets": [
             {
-              "text": "유럽투자은행이 1억 유로의 재보증을 제공해 유럽 풍력 공급망에 최대 16억 유로 투자 유치를 추진.",
-              "source": "EUBizNews",
-              "url": "https://www.eubiznews.com/article/eib-and-unicredit-to-mobilise-up-to-1-6bn-for-wind-energy-starting-wit",
+              "text": "유럽이사회, 차기 ECB 총재로 파블로 에르난데스 데 코스를 지명하고 의회·ECB 의견 청취 예정.",
+              "source": "유럽이사회",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/26/european-council-puts-forward-pablo-hernandez-de-cos-as-next-president-of-the-european-central-bank/",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "tag": "[디지털 규제]",
+          "korea": false,
+          "title": "EU 이사회, 디지털망·클라우드 법안 논의 예고",
+          "bullets": [
+            {
+              "text": "EU 이사회, 12월 1일 통신장관 회의에서 디지털네트워크법과 클라우드·AI 개발법 논의 예정.",
+              "source": "EU 이사회",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/media-advisory-transport-telecommunications-and-energy-council-transport-and-telecommunications-of-30-november-and-1-december-2026/",
               "date": "2026-11-27"
             }
           ]
@@ -213,45 +221,15 @@
       "title": "EU 통계발표",
       "items": [
         {
-          "date": "2026-11-27",
-          "tag": "[EU 집행위]",
-          "title": "EU·유로지역 11월 경기체감지수",
+          "date": "2026-11-26",
+          "tag": "[ECB]",
+          "title": "유로지역 10월 통화량·민간대출",
           "bullets": [
             {
-              "text": "EU 경기체감지수는 전월 대비 0.5포인트 하락한 96.0, 유로지역은 0.7포인트 하락한 95.8로 집계.",
-              "source": "EU 집행위원회",
-              "url": "https://economy-finance.ec.europa.eu/document/download/00980c76-91e9-4843-85b2-51ef1e599368_en?filename=bcs_2026_11_en.pdf",
-              "date": "2026-11-27"
-            }
-          ],
-          "korea": false
-        },
-        {
-          "date": "2026-11-27",
-          "tag": "[Eurostat]",
-          "title": "EU 항만 2025년 여객 수송 실적",
-          "bullets": [
-            {
-              "text": "EU 항만 여객이 전년보다 550만 명 늘어난 4억 2,340만 명으로 2002년 집계 시작 이후 최고치 기록.",
-              "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261127-1",
-              "altUrl": "https://zpravy.kurzy.cz/883550-eu-ports-reach-a-record-423-4-million-passengers/",
-              "date": "2026-11-27"
-            }
-          ],
-          "korea": false
-        },
-        {
-          "date": "2026-11-27",
-          "tag": "[Eurostat]",
-          "title": "EU 2024년 주요 지역별 과일 생산액",
-          "bullets": [
-            {
-              "text": "과일 생산액 10억 유로 초과 지역은 6곳으로, 스페인 안달루시아가 51억 유로로 EU 1위 기록.",
-              "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261127-2",
-              "altUrl": "https://zpravy.kurzy.cz/883559-which-are-the-eus-main-fruit-producing-regions/",
-              "date": "2026-11-27"
+              "text": "10월 광의통화(M3) 증가율은 전년 대비 3.6%로 9월과 동일, 비금융기업 대출 증가율은 4.3%에서 4.5%로 상승.",
+              "source": "유럽중앙은행(ECB)",
+              "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html",
+              "date": "2026-11-26"
             }
           ],
           "korea": false
@@ -260,7 +238,8 @@
     }
   ],
   "notes": [
-    "EU 관보의 지속가능항공연료 반덤핑 공고는 페이지 접근 제한으로 통상총국 사건 목록과 보도로 대조.",
-    "데브레첸 BMW 공장 환경점검 보도는 원문 접근 제한으로 제외."
+    "EU 통계는 최근 24시간 내 신규 공식 발표를 확인하지 못해 11월 26일 유럽중앙은행 발표로 보완.",
+    "삼성SDI 괴드 공장 방음벽 설치 관련 회사 공지 원문 접속 불가로 최초 확인된 현지 보도 인용.",
+    "유럽통계청의 11월 26일 보완 후보는 게시 시각 미확인으로 제외."
   ]
 }
