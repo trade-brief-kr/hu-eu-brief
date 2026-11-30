@@ -1,174 +1,138 @@
 window.WEEKLY_DATA = {
-  "weekStart": "2026-11-16",
-  "weekEnd": "2026-11-22",
-  "generatedAt": "2026-11-23T09:17:46+09:00",
-  "coverage": "2026.11.16.~2026.11.22. 주간 누적",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "generatedAt": "2026-11-30T16:43:51+09:00",
+  "coverage": "2026.11.23.~2026.11.29. 주간 누적",
   "sections": [
     {
       "id": "hu_politics",
       "title": "정치 및 정부",
       "items": [
         {
-          "date": "2026-11-17",
+          "date": "2026-11-23",
           "tag": "",
           "korea": false,
-          "title": "미국, 헝가리 대러 에너지 제재 예외 연장",
+          "title": "헝가리 총리, 우크라이나 서부 방문 예고",
           "bullets": [
             {
-              "text": "미 재무부, 러시아산 원유·가스 관련 MOL·MVM의 일부 거래에 대한 제재 예외 연장.",
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/szankcio-ofac-kulugyminiszterium-mvm-mol-orosz-olaj",
-              "date": "2026-11-17"
-            },
-            {
-              "text": "MOL의 드루즈바 송유관을 통한 원유 도입 관련 거래 허가는 2027년 3월 19일까지 연장."
+              "text": "머저르 페테르 총리의 자카르파탸 방문 예고와 우크라이나의 헝가리계 언어·교육권 보장 합의 이행 가속 방침.",
+              "source": "Telex",
+              "url": "https://telex.hu/english/2026/11/23/magyar-expresses-solidarity-with-ukrainian-nation-s-unprecedented-struggle-for-survival",
+              "date": "2026-11-23"
             }
           ],
           "sources": [
             {
+              "source": "AP",
+              "url": "https://apnews.com/article/hungary-magyar-ukraine-visit-564457bace8a9053b948d3182235cc1f",
+              "date": "2026-11-23"
+            },
+            {
               "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/17/magyarorszag-egyesult-allamok-orosz-koolaj-foldgaz-szankcio-mentesseg",
-              "date": "2026-11-17"
+              "url": "https://telex.hu/kulfold/2026/11/25/andrij-szibiha-magyar-peter-karpataljai-magyarsag-ukrajna-nyelvtorveny-felgyorsitas",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-24",
           "tag": "",
           "korea": false,
-          "title": "2027년 예산안 토론 종료·수정안 246건",
+          "title": "헝가리 의회, 신규 노령연금 최저액 인상",
           "bullets": [
             {
-              "text": "헝가리 의회, 16~18일 2027년 예산안 일반토론을 마치고 19일까지 수정안 246건 접수.",
+              "text": "2027년 1월부터 새로 산정하는 완전노령연금의 월 최저액을 2만8,500포린트에서 12만 포린트로 인상.",
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/24/orszaggyules-nyugdijszabalyok-modositasa-emeles",
+              "date": "2026-11-24"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Magyar Nemzet",
+              "url": "https://magyarnemzet.hu/gazdasag/2026/11/hozzafogott-a-tisza-az-adorendszer-felforgatasahoz-beindult-a-torvenygyar",
+              "date": "2026-11-24"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "tag": "[한국기업]",
+          "korea": true,
+          "title": "헝가리 의회, 환경감독청 신설 논의",
+          "bullets": [
+            {
+              "text": "전국 환경감독청 신설안 본회의 논의와 배터리 전담 부서 설치를 통한 괴드·이반차 공장 환경감독 강화 계획.",
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261119/kozel-250-modosito-javaslat-erkezett-a-magyar-koltsegveteshez-877852",
-              "date": "2026-11-19"
-            },
-            {
-              "text": "정부안은 재정적자 목표를 올해 GDP 대비 7.5%에서 내년 4.9%로 낮추는 내용."
+              "url": "https://www.portfolio.hu/percrol-percre/878890/koltsegvetesi-vitaval-folytatodik-a-parlamenti-het-1067848",
+              "date": "2026-11-25"
             }
           ],
           "sources": [
             {
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/18/boda-nikoletta-penzugyminiszterium-orszaggyules-koltsegvetesi-vita",
-              "date": "2026-11-18"
-            },
-            {
-              "source": "Origo",
-              "url": "https://www.origo.hu/belpol/2026/11/koltsegvetes-vesztese-kozeposztaly-lesz-a-kdnp-szerint",
-              "date": "2026-11-16"
+              "source": "Hírklikk",
+              "url": "https://hirklikk.hu/kozelet/celkeresztben-az-akkugyartas/460007/",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-26",
           "tag": "[EU–헝가리]",
           "korea": false,
-          "title": "EU, 헝가리 방위대출 계획 승인",
+          "title": "헝가리, EU 회복기금 조달 의혹 수사",
           "bullets": [
             {
-              "text": "EU 이사회, 헝가리에 공동 방산 조달을 위한 최대 54억1,000만 유로의 SAFE 대출 지원 결정.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/meetings/gac/2026/11/19/",
-              "date": "2026-11-19"
-            },
-            {
-              "text": "총 대출액에 약 8억1,080만 유로의 선지급분 포함."
-            }
-          ],
-          "sources": [
-            {
+              "text": "보건부 장관의 고발에 따라 경찰이 EU 회복기금 관련 공공조달 비리 의혹 수사에 착수.",
               "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/19/eu-europai-unio-tanacsa-safe-jovahagyas",
-              "date": "2026-11-19"
-            },
-            {
-              "source": "Index",
-              "url": "https://index.hu/gazdasag/2026/11/19/altalanos-ugyek-tanacsa-safe-vedelmi-program-reszvetel-biro-nagy-andras/",
-              "date": "2026-11-19"
+              "url": "https://telex.hu/belfold/2026/11/26/unios-kozbeszerzes-visszaeles-gyanu-feljelentes-hegedus-zsolt",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-27",
           "tag": "[EU–헝가리]",
           "korea": false,
-          "title": "헝가리 회복기금 지급 일부 예비 승인",
+          "title": "EU 정상회의, 장기예산 합의 불발",
           "bullets": [
             {
-              "text": "EU 집행위, 헝가리의 회복기금 100억 유로 지급 신청 예비 심사에서 이행 목표 127개 중 126개 충족 판정.",
-              "source": "EU 집행위",
-              "url": "https://reforms-investments.ec.europa.eu/document/download/ca39b69b-4fa4-4c07-b245-2d465fe17451_en?filename=C_2026_8445_1_EN_annexe_acte_autonome_nlw_part1_v1.pdf",
-              "date": "2026-11-20"
+              "text": "2028~2034년 EU 장기예산 합의 불발과 우크라이나 추가 대출안의 12월 재논의 예정.",
+              "source": "유럽이사회",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/remarks-by-president-antonio-costa-at-the-press-conference-following-the-special-european-council-meeting-of-26-november-2026/",
+              "date": "2026-11-27"
             },
             {
-              "text": "세제 중간평가 요건 한 건은 미충족 판정이며, EU 경제금융위원회 의견 수렴 후 최종 결정 예정."
+              "text": "헝가리 총리는 자국 배정액 삭감·분담금 인상과 우크라이나 지원의 장기예산 연계에 반대 입장.",
+              "source": "Pénzcentrum",
+              "url": "https://www.penzcentrum.hu/gazdasag/20261126/magyar-peter-szerint-alig-van-esely-az-unios-megallapodasra-ukrajna-penze-es-a-magyar-tamogatasok-korul-elezodik-a-vita-1209748",
+              "date": "2026-11-26"
             }
           ],
           "sources": [
             {
               "source": "Euronews",
-              "url": "https://www.euronews.com/2026/11/20/eu-commission-partially-clears-hungarys-10bn-recovery-fund-payment-after-rule-of-law-refor",
-              "date": "2026-11-20"
+              "url": "https://www.euronews.com/2026/11/23/visegrad-four-leaders-voice-concerns-over-eu-budget-proposal",
+              "date": "2026-11-23"
             },
             {
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/brusszel-tisza-kormany-unios-penzek-jogallamisag-adozas",
-              "date": "2026-11-20"
-            },
-            {
-              "source": "Magyar Nemzet",
-              "url": "https://magyarnemzet.hu/kulfold/2026/11/brusszel-reszlegesen-jovahagyott-10-milliard-eurot-az-eu-penzeinkbol-magyar-peter-teljesiti-az-elvarasokat",
-              "date": "2026-11-20"
+              "source": "AP",
+              "url": "https://apnews.com/article/europe-budget-ukraine-2028-summit-costa-fd025046850b824b2e62def18408c6b6",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-29",
           "tag": "",
           "korea": false,
-          "title": "헝가리·미국 민간 원자력 협정 공포",
+          "title": "오스트리아 경제사절단 헝가리 방문 예고",
           "bullets": [
             {
-              "text": "헝가리 관보에 소형모듈원자로(SMR) 도입 검토와 기존 원전 연료 공급 협력을 담은 대미 협정 공포.",
-              "source": "Index",
-              "url": "https://index.hu/gazdasag/2026/11/21/magyarorszag-amerikai-egyesult-allamok-polgari-celu-atomenergia-program-megallapodas-magyar-kozlony/",
-              "date": "2026-11-21"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-21",
-          "tag": "",
-          "korea": false,
-          "title": "고속도로 운영권 조기 종료 첫 합의",
-          "bullets": [
-            {
-              "text": "헝가리 정부, 18일 35년 고속도로 운영권 계약 종료 결정 후 21일 조기 종료 첫 합의서에 서명.",
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/21/vitezy-david-magyar-koncesszios-infrastruktura-fejleszto-zrt-alairas-szerzodes-megszuntetes",
-              "date": "2026-11-21"
-            },
-            {
-              "text": "국영 도로공사가 2027년 4월 1일부터 고속도로망 대부분을 인수할 계획."
-            }
-          ],
-          "sources": [
-            {
-              "source": "MTI",
-              "url": "https://mti.hu/hirek/2026/11/18/magyar-peter-kormany-megszunteti-35-eves-autopalya-koncessziot",
-              "date": "2026-11-18"
-            },
-            {
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/20/reagalt-az-mkif-arra-hogy-a-kormany-megszunteti-a-35-eves-autopalya-koncessziot",
-              "date": "2026-11-20"
-            },
-            {
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/autopaya-koncesszio-orban-viktor-vitezy-david",
-              "date": "2026-11-21"
+              "text": "오스트리아 경제부 장관과 기업 26곳 대표단의 12월 1일 부다페스트 방문 및 양국 경제장관 회담 예정.",
+              "source": "오스트리아 경제·에너지·관광부(APA-OTS)",
+              "url": "https://www.ots.at/presseaussendung/OTS_20261129_OTS0003/hattmannsdorferschultz-eu-milliarden-fuer-ungarn-eroeffnen-neue-exportchancen-fuer-oesterreichs-wirtschaft",
+              "date": "2026-11-29"
             }
           ]
         }
@@ -179,262 +143,262 @@ window.WEEKLY_DATA = {
       "title": "경제 및 산업",
       "items": [
         {
-          "date": "2026-11-16",
+          "date": "2026-11-23",
           "tag": "[통계]",
           "korea": false,
-          "title": "헝가리 2분기 주택가격 전분기 대비 하락",
+          "title": "헝가리 3분기 투자 11.4% 감소",
           "bullets": [
             {
-              "text": "헝가리 중앙통계청 집계 2분기 명목 주택가격은 전년 동기 대비 11% 상승, 전분기 대비 1.4% 하락.",
+              "text": "3분기 투자 규모 전년 동기 대비 11.4%, 계절조정 기준 전분기 대비 2.8% 감소.",
               "source": "헝가리 중앙통계청(KSH)",
-              "url": "https://www.ksh.hu/s/kiadvanyok/lakaspiaci-arak-lakasarindex-2026-ii-negyedev/index.html",
-              "date": "2026-11-16"
-            },
-            {
-              "text": "중앙은행의 별도 집계에서는 3분기 전국 주택가격이 전년 동기 대비 6.6% 상승.",
-              "source": "헝가리 중앙은행(MNB)",
-              "url": "https://www.mnb.hu/letoltes/lakaspiaci-jelentes-2026-november-sajtoprezentacio.pdf",
-              "date": "2026-11-18"
+              "url": "https://www.ksh.hu/gyorstajekoztatok/ber/ber2609.html",
+              "date": "2026-11-23"
             }
           ],
           "sources": [
             {
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/ingatlan/20261116/itt-a-statisztika-komoly-fordulatot-mutatnak-a-legfrissebb-lakasar-adatok-magyarorszagon-876818",
-              "date": "2026-11-16"
+              "url": "https://www.portfolio.hu/gazdasag/20261123/gyalazatos-beruhazasi-adat-erkezett-878384",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "date": "2026-11-17",
+          "date": "2026-11-23",
           "tag": "",
           "korea": false,
-          "title": "헝가리 중앙은행 기준금리 5.50% 동결",
+          "title": "헝가리 1~10월 중앙재정 적자 5.46조 포린트",
           "bullets": [
             {
-              "text": "헝가리 중앙은행, 기준금리 5.50%와 익일물 예금·담보대출 금리 4.50%·6.50% 동결.",
-              "source": "헝가리 중앙은행(MNB)",
-              "url": "https://www.mnb.hu/en/monetary-policy/the-monetary-council/press-releases/2026/press-release-on-the-monetary-council-meeting-of-17-november-2026",
-              "date": "2026-11-17"
-            },
-            {
-              "text": "중앙은행, 에너지 가격 변동성과 대외 불확실성을 고려해 신중한 통화정책 기조 유지."
+              "text": "1~10월 중앙재정 적자 5조4,625억 포린트, EU 회복기금 선지급분 제외 시 3조2,756억 포린트.",
+              "source": "헝가리 재무부",
+              "url": "https://cdn.kormany.hu/uploads/sheets/8/86/865/86593433c7799405911f2e5b405e5b5.pdf",
+              "date": "2026-11-23"
             }
           ],
           "sources": [
             {
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/17/alapkamat-kamatdontes-monetaris-tanacs-5-5-szazalek",
-              "date": "2026-11-17"
+              "source": "Infostart",
+              "url": "https://infostart.hu/gazdasag/2026/11/23/igy-alakul-a-koltsegvetes-tizhavi-korrigalt-hianya",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "date": "2026-11-17",
-          "tag": "[EU–헝가리]",
+          "date": "2026-11-24",
+          "tag": "[세제]",
           "korea": false,
-          "title": "EU 집행위, 헝가리 내년 성장률 2.8% 전망",
+          "title": "헝가리 의회, 대기업 법인세 15% 의결",
           "bullets": [
             {
-              "text": "EU 집행위 가을 전망에서 헝가리 성장률을 2026년 1.8%, 2027년 2.8%로 제시.",
-              "source": "EU 집행위",
-              "url": "https://economy-finance.ec.europa.eu/economic-surveillance-eu-member-states/country-pages-including-country-reports/hungary/economic-forecast-hungary_en",
-              "date": "2026-11-17"
-            },
-            {
-              "text": "헝가리 재정적자는 GDP 대비 2026년 7.3%, 2027년 5.2%로 전망."
+              "text": "2027년 1월부터 과세연도 2년 전 매출 5억 유로 이상 대기업의 법인세율을 9%에서 15%로 인상.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261124/itt-a-dontes-emelkedik-a-nagyvallalatok-tarsasagi-adoja-atalakitjak-a-kedvezmenyeket-878648",
+              "date": "2026-11-24"
             }
           ],
           "sources": [
-            {
-              "source": "Economx",
-              "url": "https://www.economx.hu/magyar-gazdasag/2026/11/17/europai-bizottsag-gazdasag-novekedes-koltsegvetes-hiany-tisza-magyarorszag/",
-              "date": "2026-11-17"
-            },
-            {
-              "source": "Index",
-              "url": "https://index.hu/gazdasag/2026/11/22/gdp-novkedes-beruhazas-fogyasztas/",
-              "date": "2026-11-22"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "tag": "[통계]",
-          "korea": false,
-          "title": "헝가리 9월 세전 평균임금 7.3% 상승",
-          "bullets": [
-            {
-              "text": "9월 전일제 세전 월평균 임금은 73만7,400포린트로 전년 동월 대비 7.3% 상승.",
-              "source": "헝가리 중앙통계청(KSH)",
-              "url": "https://www.ksh.hu/gyorstajekoztatok/ker/ker2609.html",
-              "date": "2026-11-18"
-            },
-            {
-              "text": "세후 월평균 임금은 51만7,700포린트로 9.0% 상승, 세후 실질임금은 7.3% 상승."
-            }
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "tag": "[한국기업]",
-          "korea": true,
-          "title": "솔루스 헝가리 자회사 과거 제재 공개",
-          "bullets": [
-            {
-              "text": "현지 당국, 솔루스 자회사 볼타의 쾨르녜 공장에 폐기물 관리 위반으로 부과한 작년 벌금 4억 포린트 공개.",
-              "source": "Telex",
-              "url": "https://telex.hu/belfold/2026/11/18/voltaesh-buntetes-hulladektarolas-szennyezes",
-              "date": "2026-11-18"
-            },
-            {
-              "text": "별도의 수질오염 조사로 11월 4일부터 해당 공장 생산동 한 곳의 가동 중단."
-            }
-          ]
-        },
-        {
-          "date": "2026-11-18",
-          "tag": "[한국기업]",
-          "korea": true,
-          "title": "에코프로비엠 데브레첸 공장 공개",
-          "bullets": [
-            {
-              "text": "에코프로비엠, 현지 매체 HVG에 데브레첸 양극재 공장을 공개하고 현장 안전관리 방식 설명.",
-              "source": "HVG",
-              "url": "https://hvg.hu/360/20261118_nyitott-kapuk-fekete-ter-katodgyar-a-poripar-veszelyei-hvg",
-              "date": "2026-11-18"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-19",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리 내년 최저임금 7.5% 인상 합의",
-          "bullets": [
-            {
-              "text": "헝가리 노사정, 2027년 세전 월 최저임금을 7.5% 인상한 34만7,000포린트로 합의.",
-              "source": "헝가리 정부",
-              "url": "https://kormany.hu/hirek/megegyeztek-a-jovo-evi-minimalber-es-berminimum-osszegerol",
-              "date": "2026-11-19"
-            },
-            {
-              "text": "자격직 세전 월 최저임금은 6.1% 오른 39만6,000포린트로 합의."
-            }
-          ],
-          "sources": [
-            {
-              "source": "444",
-              "url": "https://444.hu/2026/11/19/a-minimalber-75-szazalekkal-a-garantalt-berminimum-61-szazalekkal-emelkedik-jovore",
-              "date": "2026-11-19"
-            },
             {
               "source": "Magyar Nemzet",
-              "url": "https://magyarnemzet.hu/gazdasag/2026/11/minimalber-tisza-2",
-              "date": "2026-11-19"
-            },
-            {
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261121/megjott-a-legfontosabb-tablazat-a-2027-es-minimalberrol-ennyi-lesz-a-brutto-es-netto-minimalber-877878",
-              "date": "2026-11-21"
+              "url": "https://magyarnemzet.hu/gazdasag/2026/11/hozzafogott-a-tisza-az-adorendszer-felforgatasahoz-beindult-a-torvenygyar",
+              "date": "2026-11-24"
             }
           ]
         },
         {
-          "date": "2026-11-19",
-          "tag": "",
+          "date": "2026-11-24",
+          "tag": "[세제]",
           "korea": false,
-          "title": "헝가리 산업용 전력망 요금 43~55% 인하",
+          "title": "헝가리 의회, 고액 순자산 과세안 가결",
           "bullets": [
             {
-              "text": "헝가리 에너지규제청 결정에 따라 2027년 1월부터 산업용 전력 송·배전 요금 43~55% 인하.",
+              "text": "순자산 10억 포린트 초과분에 1~1.5%를 부과하는 법안 가결과 소매업계의 사업용 자산 과세 제외 요청.",
               "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/19/aram-rendszerhasznalati-dij-valtozas-tizszeres-novekedes",
-              "date": "2026-11-19"
-            },
-            {
-              "text": "가정용 연간 배전 기본료는 1,446포린트에서 1만4,376포린트로 인상되며 정부가 인상분 보전 예정."
+              "url": "https://telex.hu/gazdasag/2026/11/24/vagyonado-elfogadtak-modositasok",
+              "date": "2026-11-24"
             }
           ],
           "sources": [
             {
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/uzlet/20261119/nagy-bejelentes-a-kormanytol-hozzanyulnak-a-rendszerhasznalati-dijakhoz-877850",
-              "date": "2026-11-19"
+              "source": "Magyar Nemzet",
+              "url": "https://magyarnemzet.hu/gazdasag/2026/11/hozzafogott-a-tisza-az-adorendszer-felforgatasahoz-beindult-a-torvenygyar",
+              "date": "2026-11-24"
             },
             {
               "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/aramszamla-tarifa-rezsi-rendszerhasznalat-rhd",
-              "date": "2026-11-21"
+              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/vagyonado-koztarsasagi-elnok-ne-irja-ala-mnksz-leepites",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "tag": "",
           "korea": false,
-          "title": "무디스, 헝가리 신용등급 전망 상향",
+          "title": "헝가리 의회, 소매 마진 상한제 폐지 의결",
           "bullets": [
             {
-              "text": "무디스, 헝가리 국가신용등급을 Baa2로 유지하고 전망을 부정적에서 안정적으로 상향.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261120/megszuletett-az-itelet-magyarorszagrol-megkaptuk-az-elso-hitelminositoi-ajandekot-878160",
-              "date": "2026-11-20"
-            },
-            {
-              "text": "헝가리 중앙은행 신용등급도 Baa2 유지, 전망은 부정적에서 안정적으로 상향."
+              "text": "식품·생활용품 소매 마진 상한제 폐지안 가결, 관보 공포 후 8일째 발효 예정.",
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/24/orszagos-kereskedelmi-szovetseg-reakcio-arresstop-kivezetes-parlament-szavazas",
+              "date": "2026-11-24"
             }
           ],
           "sources": [
             {
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/moodys-hitelminosito-magyar-allamadossag-besorolas",
-              "date": "2026-11-20"
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261123/kapitany-istvan-elarulta-milyen-karos-hatasai-vannak-az-arresstopnak-878530",
+              "date": "2026-11-23"
+            },
+            {
+              "source": "HVG",
+              "url": "https://hvg.hu/itthon/20261129_boka-janos-arresstop-kivezetese-karacsonyi-ajandek-a-multiknak",
+              "date": "2026-11-29"
             }
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-24",
           "tag": "[한국기업]",
           "korea": true,
-          "title": "한국타이어 헝가리 증설라인 가동 목표",
+          "title": "에코프로비엠, 데브레첸 공장 연기 발생 공개",
           "bullets": [
             {
-              "text": "한국타이어, 헝가리 트럭·버스용 타이어 증설라인의 2027년 2분기 말 완전 가동 목표.",
-              "source": "The Korea Times",
-              "url": "https://www.koreatimes.co.kr/business/companies/20261120/china-exposure-set-to-widen-profit-gap-among-korean-tire-makers",
-              "date": "2026-11-20"
+              "text": "에코프로비엠, 16일 소성설비 정비 중 연기가 발생해 직원이 소화기로 대응했다고 설명.",
+              "source": "Debreciner",
+              "url": "https://debreciner.hu/cikk/csak-a-debreciner-kerdeseinek-hatasara-adott-ki-kozlemenyt-az-ecopro-a-balesetrol",
+              "date": "2026-11-24"
             }
           ]
         },
         {
-          "date": "2026-11-20",
+          "date": "2026-11-26",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리, 2027년 최저임금 인상 합의 서명",
+          "bullets": [
+            {
+              "text": "2027년 월 최저임금 7.5% 인상(34만7,000포린트) 및 자격 직종 최저임금 6.1% 인상(39만6,000포린트) 합의 서명.",
+              "source": "헝가리 정부",
+              "url": "https://kormany.hu/hirek/alairtak-a-jovo-evi-kotelezo-legkisebb-berekrol-szolo-megallapodast",
+              "date": "2026-11-26"
+            }
+          ],
+          "sources": [
+            {
+              "source": "MTI",
+              "url": "https://mti.hu/hirek/2026/11/26/alairtak-jovo-evre-vonatkozo-minimalber-es-garantalt-berminimum-emeleserol-szolo",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
           "tag": "[통계]",
           "korea": false,
-          "title": "헝가리 3분기 기업·가계 대출 증가",
+          "title": "헝가리 10월 실업률 4.4%",
           "bullets": [
             {
-              "text": "9월 말 기업대출 잔액은 전년 동월 대비 11.3%, 가계대출 잔액은 21.8% 증가.",
-              "source": "헝가리 중앙은행(MNB)",
-              "url": "https://www.mnb.hu/en/pressroom/news/news-2026/corporate-and-household-loans-outstanding-continued-to-expand-significantly-in-2026-q3",
-              "date": "2026-11-20"
-            },
+              "text": "10월 15~74세 취업자 468만2,000명, 실업률 4.4%로 전월 대비 0.2%포인트 하락.",
+              "source": "헝가리 중앙통계청(KSH)",
+              "url": "https://www.ksh.hu/gyorstajekoztatok/fem/fem2610.html",
+              "date": "2026-11-26"
+            }
+          ],
+          "sources": [
             {
-              "text": "중소기업 대출 잔액은 잠정치 기준 전년 동월 대비 10.7% 증가."
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/26/ksh-oktoberi-foglalkoztatottsag",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "date": "2026-11-21",
-          "tag": "[한국기업]",
-          "korea": true,
-          "title": "삼성SDI 괴드공장 가동률 70% 상회 추정",
+          "date": "2026-11-27",
+          "tag": "[에너지]",
+          "korea": false,
+          "title": "헝가리 전력망 유연 접속 규정 공포",
           "bullets": [
             {
-              "text": "헝가리 MBH은행, 상반기 자료를 근거로 삼성SDI 괴드공장 가동률이 70%를 넘은 것으로 추정.",
+              "text": "헝가리 규제청, 전력망 유연 접속 조건과 접속료 개정 규정 공포, 2027년 1월 발효 예정.",
+              "source": "헝가리 관보(Magyar Közlöny)",
+              "url": "https://magyarkozlony.hu/dokumentumok/b357d708c8992b04466ee971f5a42dd52b217792/letoltes",
+              "date": "2026-11-27"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261129/eveket-sporolhatnak-a-magyar-vallalkozasok-az-aramhalozati-csatlakozasnal-879932",
+              "date": "2026-11-29"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "tag": "",
+          "korea": false,
+          "title": "S&P, 헝가리 신용등급 전망 상향",
+          "bullets": [
+            {
+              "text": "헝가리 장기 국가신용등급을 BBB−로 유지하고 전망을 ‘부정적’에서 ‘안정적’으로 상향.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261127/meg-egy-ajandekot-kapott-magyarorszag-ujabb-hitelminosito-javitott-a-kilatasunkon-879822",
+              "date": "2026-11-27"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Telex",
+              "url": "https://telex.hu/gazdasag/2026/11/27/s-p-global-ratings-negativrol-stabilra-magyar-allamados-osztalyzat-kilatasat",
+              "date": "2026-11-27"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "tag": "[한국기업]",
+          "korea": true,
+          "title": "삼성SDI 괴드 공장 방음벽 설치 완료",
+          "bullets": [
+            {
+              "text": "삼성SDI, 괴드 배터리 공장의 습식 가스 세정설비에 다층 방음벽 설치 완료.",
               "source": "Hello Göd",
-              "url": "https://hellogod.hu/cikk/emelkedhetett-a-godi-samsung-gyar-kihasznaltsaga-ami-a-varos-jovo-evi-adobeveteleit-is-novelheti",
-              "date": "2026-11-21"
+              "url": "https://hellogod.hu/cikk/befejezodott-egy-zajvedelmi-beruhazas-a-samsungnal",
+              "date": "2026-11-28"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Infostart",
+              "url": "https://infostart.hu/gazdasag/2026/11/28/hatalmas-falat-epitett-a-godi-samsung",
+              "date": "2026-11-28"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-28",
+          "tag": "[EU–헝가리]",
+          "korea": false,
+          "title": "헝가리 재무부, EU와 중기 재정 협의",
+          "bullets": [
+            {
+              "text": "EU 집행위가 적자 시정 조치가 불충분하다고 판단한 가운데 헝가리 재무부는 중기 재정 경로 협의 상황 공개.",
+              "source": "Index",
+              "url": "https://index.hu/gazdasag/2026/11/28/penzugyminiszterium-koltsegvetes-fiskalis-palya-europai-bizottsag/",
+              "date": "2026-11-28"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Pénzcentrum",
+              "url": "https://www.penzcentrum.hu/gazdasag/20261128/szigoritana-a-magyar-tulzottdeficit-eljarason-az-unios-bizottsag-azonnal-reagalt-a-penzugyminiszterium-1209852",
+              "date": "2026-11-28"
+            },
+            {
+              "source": "EU 집행위원회",
+              "url": "https://economy-finance.ec.europa.eu/document/download/a41f3da8-fc02-494e-9696-290cb124b20b_en?filename=COM_2026_1053_1_EN_Recommendation_Hungary_v2.pdf",
+              "date": "2026-11-24"
             }
           ]
         }
@@ -445,182 +409,180 @@ window.WEEKLY_DATA = {
       "title": "EU 경제통상 이슈",
       "items": [
         {
-          "date": "2026-11-16",
+          "date": "2026-11-23",
           "tag": "[무역구제]",
           "korea": false,
-          "title": "EU, 5개국산 냉연강판 반덤핑관세",
+          "title": "EU, 복합소재 수입 세이프가드 조사 개시",
           "bullets": [
             {
-              "text": "EU 집행위, 인도·일본·대만·튀르키예·베트남산 일부 냉연강판에 확정 반덤핑관세 부과.",
-              "source": "EU 집행위 통상·경제안보총국",
-              "url": "https://policy.trade.ec.europa.eu/news/commission-imposes-anti-dumping-duties-certain-cold-rolled-flat-steel-products-2026-11-16_en",
-              "date": "2026-11-16"
-            },
-            {
-              "text": "관세율은 인도 9.5%, 일본 27.9%, 대만 20.7~27%, 튀르키예 3~7.8%, 베트남 16%."
+              "text": "EU 집행위, 유리섬유 보강재와 수지 등 일부 복합소재 원재료 수입에 대한 세이프가드 조사 개시.",
+              "source": "EU 관보",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AC_202606060",
+              "date": "2026-11-23"
             }
           ],
           "sources": [
             {
-              "source": "Daily Sabah",
-              "url": "https://www.dailysabah.com/business/economy/eu-imposes-anti-dumping-duties-on-steel-from-turkiye-4-other-countries",
-              "date": "2026-11-16"
+              "source": "Euronews",
+              "url": "https://www.euronews.com/2026/11/23/eu-targets-chinese-imports-in-fresh-trade-defence-investigation",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-11-23",
           "tag": "[제재]",
           "korea": false,
-          "title": "EU, 러시아 전쟁자금 관련 제재 확대",
+          "title": "EU 집행위, 22차 대러 제재안 제안",
           "bullets": [
             {
-              "text": "EU 이사회, 러시아 전쟁자금 조달과 그림자 선단 지원에 관여한 개인 12명·단체 101곳 제재.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/16/ukraine-eu-lists-113-individuals-and-entities-to-further-restrict-russia-s-ability-to-finance-its-war-of-aggression/",
-              "date": "2026-11-16"
-            },
+              "text": "러시아 은행 약 60곳과의 거래 금지·SWIFT 배제 및 가상자산·결제망 제재 확대 제안.",
+              "source": "EU 집행위원회",
+              "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2563",
+              "date": "2026-11-23"
+            }
+          ],
+          "sources": [
             {
-              "text": "러시아 은행·금융기관 약 50곳을 포함해 자산동결 및 자금제공 금지 적용."
+              "source": "Euronews",
+              "url": "https://www.euronews.com/2026/11/23/eu-goes-after-russias-banks-soldiers-and-athletes-in-new-sanctions-package",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "date": "2026-11-17",
-          "tag": "[무역구제]",
+          "date": "2026-11-23",
+          "tag": "[CBAM]",
           "korea": false,
-          "title": "EU, 중국·인도·일본산 PVDF 수입 등록",
+          "title": "영국, EU산 제품 CBAM 면제안 공개",
           "bullets": [
             {
-              "text": "EU 관보, 중국·인도·일본산 1차 형태 폴리비닐리덴플루오라이드(PVDF) 수입 등록 규정 게재.",
-              "source": "EU 관보",
-              "url": "https://publications.europa.eu/resource/cellar/79d0449f-e227-11f1-aefc-01aa75ed71a1.0006.01/DOC_1",
-              "date": "2026-11-17"
-            },
+              "text": "2027년 1월부터 EU·유럽경제지역·스위스산 대상 품목을 탄소국경조정제도에서 면제하는 법안 초안 공개.",
+              "source": "영국 정부",
+              "url": "https://www.gov.uk/government/publications/draft-legislation-exemption-for-eu-eea-and-swiss-origin-goods-from-cbam",
+              "date": "2026-11-23"
+            }
+          ],
+          "sources": [
             {
-              "text": "18일 발효하며 향후 요건 충족 시 등록 수입분에 반덤핑관세 소급 부과 가능."
+              "source": "Bloomberg Tax",
+              "url": "https://news.bloomberglaw.com/financial-accounting/uk-issues-draft-law-to-exempt-eu-goods-from-carbon-border-levy",
+              "date": "2026-11-23"
             }
           ]
         },
         {
-          "date": "2026-11-17",
-          "tag": "[한–EU]",
+          "date": "2026-11-24",
+          "tag": "[무역구제]",
           "korea": true,
-          "title": "한·EU FTA 이행·통관 협의 결과 공개",
+          "title": "EU, 한국산 하이브리드차 잠정 수입쿼터",
           "bullets": [
             {
-              "text": "관세청, 주한 EU 대사와 FTA 이행 및 통관환경 개선을 협의한 결과 공개.",
-              "source": "관세청",
-              "url": "https://customs.go.kr/kcs/na/ntt/selectNttInfo.do?bbsId=1362&mi=2891&nttSn=10183764&nttSnUrl=2abe10f39acf3f021d52add354c8fc68",
-              "date": "2026-11-17"
+              "text": "EU, 일부 신형 하이브리드 승용차에 12월 1일부터 200일간 적용할 잠정 수입쿼터를 관보에 공표.",
+              "source": "EU 관보",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202602614",
+              "date": "2026-11-24"
             },
             {
-              "text": "관세청, 마약 밀반입과 지식재산권 침해 대응을 위한 정보 교환·단속 협력 확대 요청."
+              "text": "한국산 총 6만7,924대 중 내년 2월 말까지 3만566대 배정, 쿼터 소진 시 수입 불허.",
+              "source": "EU 관보",
+              "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ%3AL_202602614",
+              "date": "2026-11-24"
             }
           ],
           "sources": [
             {
               "source": "연합뉴스",
-              "url": "https://www.yna.co.kr/view/AKR20261117038700002",
-              "date": "2026-11-17"
+              "url": "https://www.yna.co.kr/view/AKR20261124170600098",
+              "date": "2026-11-24"
+            },
+            {
+              "source": "2EU Brussels",
+              "url": "https://2eu.brussels/en/news/eu-introduces-import-quotas-for-new-hybrid-cars-from-1-december-with-a-separate-cap-for-china",
+              "date": "2026-11-24"
             }
           ]
         },
         {
-          "date": "2026-11-18",
-          "tag": "[CBAM]",
-          "korea": false,
-          "title": "EU 탄소국경조정제도, 노르웨이·아이슬란드 확대",
+          "date": "2026-11-25",
+          "tag": "[통상]",
+          "korea": true,
+          "title": "미국, EU·한국산 301조 관세안 제시",
           "bullets": [
             {
-              "text": "EU 집행위, 노르웨이·아이슬란드가 2027년 1월부터 탄소국경조정제도(CBAM)를 적용한다고 발표.",
-              "source": "EU 집행위 조세관세총국",
-              "url": "https://taxation-customs.ec.europa.eu/news/extension-cbam-iceland-and-norway-2026-11-18_en",
-              "date": "2026-11-18"
+              "text": "미국 무역대표부, 제조업 과잉생산을 근거로 일부 품목을 제외한 EU산 15%·한국산 최대 15% 관세율 제안.",
+              "source": "미국 무역대표부(USTR)",
+              "url": "https://www.ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+              "date": "2026-11-25"
             },
             {
-              "text": "철강·알루미늄·비료·시멘트 연간 50톤 기준은 EU와 두 나라의 수입량을 합산해 적용."
+              "text": "EU 집행위, 미국의 EU 제조업 과잉생산 판단에 반박.",
+              "source": "Le Temps",
+              "url": "https://www.letemps.ch/en/world/countries-targeted-by-new-us-tariffs-voice-their-displeasure",
+              "date": "2026-11-26"
             }
           ],
           "sources": [
             {
-              "source": "2eu.brussels",
-              "url": "https://2eu.brussels/en/news/cbam-expands-to-norway-and-iceland-in-2027-with-mutual-authorisations-and-a-50-tonne-import-threshold",
-              "date": "2026-11-18"
+              "source": "뉴스1",
+              "url": "https://www.news1.kr/world/usa-canada/6367236",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "date": "2026-11-20",
-          "tag": "[CBAM]",
+          "date": "2026-11-26",
+          "tag": "[공급망]",
           "korea": false,
-          "title": "EU·영국, 배출권 연계·검역 협상 타결",
+          "title": "EU·CPTPP, 공급망 조기경보망 출범",
           "bullets": [
             {
-              "text": "EU·영국, 2028년 적용을 목표로 배출권거래제 연계 협상을 마치고 CBAM 상호 면제 추진.",
-              "source": "유럽이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/20/joint-statement-eu-united-kingdom-summit-20-november-2026/",
-              "date": "2026-11-20"
-            },
-            {
-              "text": "대부분의 동식물·관련 제품에 검역 증명서와 검사를 없애는 협정은 2028년 3월 적용 목표."
+              "text": "하노이 무역·투자 대화에서 공급망 교란 정보를 공유하고 대응을 조율하는 조기경보망 출범.",
+              "source": "EU 집행위원회 통상총국",
+              "url": "https://policy.trade.ec.europa.eu/news/eu-launches-supply-chain-early-warning-network-trans-pacific-bloc-2026-11-26_en",
+              "date": "2026-11-26"
             }
           ],
           "sources": [
             {
-              "source": "유럽이사회",
-              "url": "https://data.consilium.europa.eu/doc/document/ST-16174-2026-INIT/en/pdf",
-              "date": "2026-11-20"
+              "source": "2EU Brussels",
+              "url": "https://2eu.brussels/en/news/eu-and-12-cptpp-countries-launch-early-warning-network-to-anticipate-supply-chain-disruptions",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-21",
-          "tag": "[FTA]",
+          "date": "2026-11-27",
+          "tag": "[무역구제]",
           "korea": false,
-          "title": "EU·인도네시아 무역·투자협정 서명",
+          "title": "EU, 중국·싱가포르산 항공연료 반덤핑 조사",
           "bullets": [
             {
-              "text": "EU·인도네시아, 포괄적경제동반자협정(CEPA)과 투자보호협정(IPA)에 서명.",
-              "source": "EU 집행위",
-              "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2532/IP_26_2532_EN.pdf",
-              "date": "2026-11-21"
-            },
-            {
-              "text": "협정 이행 시 인도네시아의 EU산 수입 관세 품목 98.5%에서 관세 철폐 예정."
+              "text": "중국·싱가포르산 지속가능항공연료(SAF) 수입의 덤핑과 역내 산업 피해 여부를 조사하는 개시 공고 게재.",
+              "source": "EU 관보",
+              "url": "https://eur-lex.europa.eu/eli/C/2026/6262/oj",
+              "date": "2026-11-27"
             }
           ],
           "sources": [
             {
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/18/eu-indonesia-council-greenlights-signature-of-landmark-trade-and-investment-agreements/",
-              "date": "2026-11-18"
-            },
-            {
-              "source": "인도네시아 무역부",
-              "url": "https://www.kemendag.go.id/berita/siaran-pers/eu-cepa-ditandatangani-mendag-busan-optimistis-pasar-uni-eropa-makin-terbuka",
-              "date": "2026-11-21"
+              "source": "유럽바이오디젤위원회(EBB)",
+              "url": "https://ebb-eu.org/news/ebb-welcomes-the-eu-commissions-action-to-address-unfair-trading-practices-from-chinese-biosaf-exporters-on-the-eu-market/",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-22",
-          "tag": "",
-          "korea": false,
-          "title": "EU 등 반대에 COP31 포괄 합의 불발",
+          "date": "2026-11-27",
+          "tag": "[한–EU]",
+          "korea": true,
+          "title": "한국 완성차업계, EU 산업가속화법 대응 요청",
           "bullets": [
             {
-              "text": "EU 등은 화석연료 전환을 명시하지 않은 최종 초안에 반대해 COP31의 포괄 결정문 채택 불발.",
-              "source": "Euronews",
-              "url": "https://www.euronews.com/2026/11/22/cop31-climate-talks-fail-after-eu-and-others-reject-final-deal-proposal",
-              "date": "2026-11-22"
-            }
-          ],
-          "sources": [
-            {
-              "source": "유엔기후변화협약(UNFCCC)",
-              "url": "https://docs.unfccc.int/documents/10000419/files/en/dt_cop31_cover_decision_COP.pdf",
-              "date": "2026-11-22"
+              "text": "한국 완성차업계, EU 역내산 우대 입법에 대응해 정부에 EU와의 협의 강화 요청.",
+              "source": "머니투데이",
+              "url": "https://www.mt.co.kr/industry/2026/11/27/2026112707562186126",
+              "date": "2026-11-27"
             }
           ]
         }
@@ -631,86 +593,86 @@ window.WEEKLY_DATA = {
       "title": "EU 통계발표",
       "items": [
         {
-          "date": "2026-11-16",
+          "date": "2026-11-25",
           "tag": "[통계]",
           "korea": false,
-          "title": "유로지역·EU 9월 산업생산",
+          "title": "EU 3분기 역외 상품교역 360억 유로 적자",
           "bullets": [
             {
-              "text": "전월 대비 유로지역 0.2%·EU 0.5% 증가, 전년 동월 대비 각각 1.5%·0.8% 감소.",
+              "text": "EU 역외 상품교역 적자 360억 유로, 전분기 대비 수출 1.8%·수입 1.7% 증가.",
               "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-16112026-ap",
-              "date": "2026-11-16"
+              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261125-1",
+              "date": "2026-11-25"
             }
           ]
         },
         {
-          "date": "2026-11-18",
+          "date": "2026-11-25",
           "tag": "[통계]",
           "korea": false,
-          "title": "유로지역 10월 소비자물가 확정치",
+          "title": "유로지역 2026년 매장 결제수단",
           "bullets": [
             {
-              "text": "유로지역 소비자물가 전년 동월 대비 4.0% 상승(9월 3.8%), 에너지 물가 21.0% 상승.",
+              "text": "매장 결제 건수 기준 실물카드 45%·현금 44%·모바일 9%, 모바일은 2024년 6%에서 상승.",
+              "source": "유럽중앙은행(ECB)",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+              "date": "2026-11-25"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "tag": "[통계]",
+          "korea": false,
+          "title": "유로지역 10월 통화량·민간대출",
+          "bullets": [
+            {
+              "text": "광의통화(M3) 전년 동월 대비 3.6% 증가로 전월과 동일, 비금융기업 대출 증가율은 4.3%에서 4.5%로 상승.",
+              "source": "유럽중앙은행(ECB)",
+              "url": "https://www.ecb.europa.eu/press/stats/md/html/ecb.md2610~4bad1d63b5.en.html",
+              "date": "2026-11-26"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-26",
+          "tag": "[통계]",
+          "korea": false,
+          "title": "EU 3분기 대중국 상품교역",
+          "bullets": [
+            {
+              "text": "중국산 상품 수입 1,630억 유로로 전년 동기 대비 14.0% 증가, 대중 수출 491억 유로로 0.1% 감소.",
               "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-18112026-ap",
-              "date": "2026-11-18"
+              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261126-1",
+              "date": "2026-11-26"
             }
           ]
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-27",
           "tag": "[통계]",
           "korea": false,
-          "title": "유로지역·EU 9월 건설생산",
+          "title": "EU·유로지역 11월 경기체감지수",
           "bullets": [
             {
-              "text": "전월 대비 유로지역 0.1% 증가·EU 0.5% 감소, 전년 동월 대비 각각 1.5%·1.4% 감소.",
-              "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/4-19112026-ap",
-              "date": "2026-11-19"
+              "text": "EU 경기체감지수는 전월 대비 0.5포인트 하락한 96.0, 유로지역은 0.7포인트 하락한 95.8로 집계.",
+              "source": "EU 집행위원회",
+              "url": "https://economy-finance.ec.europa.eu/document/download/00980c76-91e9-4843-85b2-51ef1e599368_en?filename=bcs_2026_11_en.pdf",
+              "date": "2026-11-27"
             }
           ]
         },
         {
-          "date": "2026-11-19",
+          "date": "2026-11-27",
           "tag": "[통계]",
           "korea": false,
-          "title": "유로지역 9월 경상수지",
+          "title": "유로지역 10월 소비자 기대인플레이션",
           "bullets": [
             {
-              "text": "9월 120억 유로 흑자로 전월과 비슷한 수준, 최근 12개월 누적 흑자 2,480억 유로.",
-              "source": "ECB",
-              "url": "https://www.ecb.europa.eu/press/stats/bop/2026/html/ecb.bp261119~9319ec6fea.en.html",
-              "date": "2026-11-19"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-20",
-          "tag": "[통계]",
-          "korea": false,
-          "title": "EU·유로지역 11월 소비자신뢰 속보",
-          "bullets": [
-            {
-              "text": "소비자신뢰지수는 EU −16.5(전월 대비 0.8p 상승), 유로지역 −16.9(1.0p 상승)로 집계.",
-              "source": "EU 집행위 경제금융총국",
-              "url": "https://economy-finance.ec.europa.eu/document/download/5c0a0ea5-f96e-461f-90df-794ad7da8645_en?filename=Flash_consumer_2026_11_en.pdf",
-              "date": "2026-11-20"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-20",
-          "tag": "[통계]",
-          "korea": false,
-          "title": "EU 2025년 말 정부부채 보유 구조",
-          "bullets": [
-            {
-              "text": "체코·스웨덴의 국내 금융기관 보유 비중은 각각 69%, 헝가리 국내 비금융부문 비중은 23%로 집계.",
-              "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/en/web/products-eurostat-news/w/ddn-20261120-1",
-              "date": "2026-11-20"
+              "text": "향후 12개월 기대인플레이션 중간값은 9월 3.1%에서 10월 3.5%, 3년 기대치는 2.9%에서 3.0%로 상승.",
+              "source": "유럽중앙은행(ECB)",
+              "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+              "date": "2026-11-27"
             }
           ]
         }
@@ -718,7 +680,6 @@ window.WEEKLY_DATA = {
     }
   ],
   "notes": [
-    "헝가리·미국 민간 원자력 협정은 헝가리 관보 원문 접속 지연으로 Index 보도와 관보 재게재본에서 확인.",
-    "무디스 등급 조정은 평가사 발표 원문 미확인으로 헝가리 언론 보도에 근거."
+    "지속가능항공연료 반덤핑 조사 공고는 EUR-Lex 본문 접근 제한으로 관보 색인과 제소기관 발표를 대조해 확인."
   ]
 };
