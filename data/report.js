@@ -1,6 +1,6 @@
 window.REPORT_DATA = {
-  "date": "2026-11-30",
-  "generatedAt": "2026-11-30T16:35:48+09:00",
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T16:15:05+09:00",
   "coverage": "최근 24시간 발표 중심",
   "sections": [
     {
@@ -8,19 +8,26 @@ window.REPORT_DATA = {
       "title": "정치 및 정부",
       "items": [
         {
-          "date": "2026-11-28",
+          "date": "2026-11-30",
           "tag": "",
           "korea": false,
-          "title": "헝가리 교육부, 국가교원단체 폐지안 설명",
+          "title": "헝가리, 공연예술 지원금 지급 중단",
           "bullets": [
             {
-              "text": "교육부 장관은 교원 지원 실적이 저조하다는 설문 결과를 국가교원단체 폐지 법안의 근거로 제시.",
+              "text": "타르 졸탄 문화 담당 장관, 배분 절차를 조사한 뒤 30억 포린트 규모의 공연예술 지원금 지급 중단.",
               "source": "Telex",
-              "url": "https://telex.hu/belfold/2026/11/28/januartol-megszunik-a-nemzeti-pedagogus-kar",
-              "date": "2026-11-28"
+              "url": "https://telex.hu/belfold/2026/11/30/magyar-szinhazi-tarsasag-fesz-tarr-zoltan-iden-talaljon-megoldast-3-milliard-kiosztasara",
+              "date": "2026-11-30"
             },
             {
-              "text": "법안에 따라 단체를 연말에 폐지하고 연간 운영비 1억 5,000만 포린트는 교원 전문단체 공모에 배분할 방침."
+              "text": "공연예술단체 두 곳은 지원 예산 유지를 요청했으며, 총리는 너지 에르빈 차관의 사의 반려."
+            }
+          ],
+          "sources": [
+            {
+              "source": "Világgazdaság",
+              "url": "https://www.vg.hu/kozelet/2026/11/szinhaz-szovetseg-nagy-ervin-ugy-tarr-zoltan-tamogatas",
+              "date": "2026-11-30"
             }
           ]
         },
@@ -28,19 +35,12 @@ window.REPORT_DATA = {
           "date": "2026-11-30",
           "tag": "",
           "korea": false,
-          "title": "헝가리 의회, 총리 연설·대정부 질의 예정",
+          "title": "헝가리 대통령, 체육단체법 위헌심사 청구",
           "bullets": [
             {
-              "text": "헝가리 의회는 30일 오후 1시 머저르 페테르 총리의 연설로 개회한 뒤 90분간 대정부 질의 예정.",
-              "source": "Magyar Nemzet",
-              "url": "https://magyarnemzet.hu/belfold/2026/11/parlament-orszaggyules-magyar-peter-tisza-kormany-koltsegvetes-2027",
-              "date": "2026-11-30"
-            }
-          ],
-          "sources": [
-            {
-              "source": "24.hu",
-              "url": "https://24.hu/belfold/2026/11/30/magyar-peter-felszolalasaval-folytatodik-a-maratoni-uleshet-a-parlamentben/",
+              "text": "버커 언드라시 대통령, 정치인의 체육단체 임원 취임을 제한하는 법률을 공포 전 헌법재판소에 회부.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261130/nem-irta-ala-a-lex-kubatovot-baka-andras-koztarsasagi-elnok-880146",
               "date": "2026-11-30"
             }
           ]
@@ -52,47 +52,19 @@ window.REPORT_DATA = {
       "title": "경제 및 산업",
       "items": [
         {
-          "date": "2026-11-27",
-          "tag": "",
-          "korea": false,
-          "title": "S&P, 헝가리 국가신용등급 전망 상향",
+          "date": "2026-11-30",
+          "tag": "[한국기업]",
+          "korea": true,
+          "title": "헝가리 배터리 공장 환경허가 실태 보도",
           "bullets": [
             {
-              "text": "S&P는 헝가리 국가신용등급 전망을 ‘부정적’에서 ‘안정적’으로 상향.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261127/megszolalt-karman-andras-az-sp-lepese-utan-879824",
-              "date": "2026-11-27"
-            }
-          ]
-        },
-        {
-          "date": "2026-11-29",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리 최저임금 실수령액 인상 전망",
-          "bullets": [
-            {
-              "text": "재무장관은 내년 1월 임금 인상과 세액공제로 최저임금 실수령액이 월 약 3만 7,000포린트 늘어날 것으로 전망.",
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/minimalber-beremeles-karman-andras-valtozas-adojovairas",
-              "date": "2026-11-29"
+              "text": "아틀라초, 솔루스첨단소재 계열 동박 공장과 인지컨트롤스 조립 공장의 통합환경허가 없는 가동 사례 보도.",
+              "source": "Átlátszó",
+              "url": "https://atlatszo.hu/kornyezet/2026/11/30/orszagszerte-kornyezethasznalati-engedely-nelkul-mukodnek-akkumulator-ipari-uzemek/",
+              "date": "2026-11-30"
             },
             {
-              "text": "세액공제는 월 세전 69만 4,000포린트까지 적용되며, 재무부 추산 수혜 대상은 약 250만 명."
-            }
-          ]
-        },
-        {
-          "date": "2026-11-29",
-          "tag": "",
-          "korea": false,
-          "title": "오스트리아 경제사절단 헝가리 방문 예고",
-          "bullets": [
-            {
-              "text": "오스트리아 경제부는 경제장관과 26개 기업 대표가 12월 1일 헝가리를 방문해 수출 기회를 논의할 예정이라고 발표.",
-              "source": "Telex",
-              "url": "https://telex.hu/gazdasag/2026/11/29/ausztria-magyarorszag-wolfgang-hattmannsdorfer-kapitany-istvan-gazdasagi-miniszter-targyalas",
-              "date": "2026-11-29"
+              "text": "2024년 도입된 배터리 공장의 통합환경허가 의무는 시행 전 설립된 사업장에 소급 적용되지 않는다는 설명."
             }
           ]
         },
@@ -100,12 +72,63 @@ window.REPORT_DATA = {
           "date": "2026-11-30",
           "tag": "",
           "korea": false,
-          "title": "로사톰, 팍시 2호기 사업 지속 의사",
+          "title": "헝가리 고액 자산 보유세법 공포",
           "bullets": [
             {
-              "text": "로사톰 측은 팍시 원전 증설 계약을 계속 이행할 의사를 밝히고, 헝가리의 계약 해지 시 배상 가능성을 주장.",
-              "source": "444",
-              "url": "https://444.hu/2026/11/30/a-roszatom-elkotelezett-paks-ii-folytatasa-mellett",
+              "text": "헝가리, 과세대상 순자산 10억 포린트 초과분에 부과하는 자산세법을 11월 30일 관보에 게재.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261130/megjelent-a-vagyonado-torveny-eldolt-mikortol-es-mennyit-kell-fizetni-879986",
+              "date": "2026-11-30"
+            },
+            {
+              "text": "법률은 12월 31일 발효되며 올해 말 보유 자산에 대한 첫 납부기한은 2027년 8월 31일로 확정."
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "tag": "[통계]",
+          "korea": false,
+          "title": "헝가리 10월 상품무역 2억 1,500만 유로 적자",
+          "bullets": [
+            {
+              "text": "헝가리 10월 상품무역 2억 1,500만 유로 적자, 수출입 물량은 전년 동월 대비 각각 2.3%·6.5% 증가.",
+              "source": "헝가리 중앙통계청(KSH)",
+              "url": "https://www.ksh.hu/gyorstajekoztatok/kul/kul2610.html",
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 중앙은행, 기업 신용위험 확대 진단",
+          "bullets": [
+            {
+              "text": "헝가리 중앙은행, 회사채 건전성 저하와 공공조달·투자 정책 재검토에 따른 은행권 신용손실 확대 가능성 지적.",
+              "source": "헝가리 중앙은행(MNB)",
+              "url": "https://www.mnb.hu/kiadvanyok/jelentesek/penzugyi-stabilitasi-jelentes/penzugyi-stabilitasi-jelentes-2026-november",
+              "date": "2026-11-30"
+            },
+            {
+              "text": "공공조달·투자·자금지원 정책 변경에 영향을 받을 수 있는 기업 1,888곳에 은행권 익스포저 3조 3,810억 포린트.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/bank/20261130/gyulnek-a-problemak-a-vallalati-kotvenyeknel-1900-cegnek-fajhatnak-a-kormany-kozbeszerzesi-dontesei-880180",
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 중앙은행, 연말 유로화 스와프 예고",
+          "bullets": [
+            {
+              "text": "헝가리 중앙은행, 연말 유로화 유동성 공급을 위해 12월 21일 2주물 외환스와프 입찰 실시 예고.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261130/kethetes-devizaswap-tendert-tart-az-mnb-880096",
               "date": "2026-11-30"
             }
           ]
@@ -117,33 +140,50 @@ window.REPORT_DATA = {
       "title": "EU 경제통상 이슈",
       "items": [
         {
-          "date": "2026-11-27",
-          "tag": "[통상]",
+          "date": "2026-11-30",
+          "tag": "",
           "korea": false,
-          "title": "EU 통상장관회의, 대미 통상 현안 논의 예고",
+          "title": "EU, 미국에 철강·알루미늄 관세 상한 적용 촉구",
           "bullets": [
             {
-              "text": "EU 이사회는 30일 통상장관회의에서 대미 통상관계와 향후 협력 방향을 논의할 예정이라고 공지.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/11/27/media-advisory-foreign-affairs-council-trade-of-30-november-2026/",
-              "date": "2026-11-27"
+              "text": "EU 통상장관들, 미국 무역대표와의 회의에서 철강·알루미늄 파생제품에도 15% 관세 상한 적용 요구.",
+              "source": "2EU Brussels",
+              "url": "https://2eu.brussels/index.php/en/news/commission-estimates-eur22-billion-in-eu-steel-and-aluminium-derivative-exports-still-face-us-tariffs-above-15",
+              "date": "2026-11-30"
+            },
+            {
+              "text": "EU 집행위 추산 220억 유로 규모의 EU산 철강·알루미늄 파생제품 수출이 여전히 15% 초과 관세 적용 대상."
             }
           ]
         },
         {
-          "date": "2026-11-29",
-          "tag": "[자동차 규제]",
+          "date": "2026-11-30",
+          "tag": "",
           "korea": false,
-          "title": "EU, 신차 형식승인에 유로 7 적용",
+          "title": "EU 산업 인공지능 활용 권고안 제출",
           "bullets": [
             {
-              "text": "EU는 29일부터 신규 승용차·경상용차 형식승인에 브레이크 분진과 전기차 배터리 내구성 기준을 적용.",
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/nemzetkozi-gazdasag/2026/11/elektromos-autok-uj-szablyozas-kibocsatasi-hatarertek",
-              "date": "2026-11-29"
+              "text": "EU 산업 인공지능 특사, 제조업 등 6개 분야와 핵심 기술 4개 영역의 인공지능 도입 방안을 집행위원장에게 제출.",
+              "source": "2EU Brussels",
+              "url": "https://2eu.brussels/index.php/en/news/jim-hagemann-snabe-proposes-ten-initiatives-to-make-europe-a-leader-in-industrial-artificial-intelligence",
+              "date": "2026-11-30"
+            }
+          ]
+        },
+        {
+          "date": "2026-11-30",
+          "tag": "[디지털 규제]",
+          "korea": false,
+          "title": "EU, 메타의 불법 콘텐츠 신고 개선 약속 수용",
+          "bullets": [
+            {
+              "text": "EU 집행위, 페이스북·인스타그램의 불법 콘텐츠 신고와 조치 이의제기를 간소화하는 메타의 이행 약속 수용.",
+              "source": "2EU Brussels",
+              "url": "https://2eu.brussels/en/news/meta-must-simplify-illegal-content-reporting-and-moderation-appeals-on-facebook-and-instagram-within-four-months",
+              "date": "2026-11-30"
             },
             {
-              "text": "기존 형식으로 생산하는 새 승용차와 경상용차에는 2027년 11월 29일부터 적용."
+              "text": "디지털서비스법에 따라 해당 약속에 법적 구속력 부여 및 메타에 4개월 이내 이행 의무 부과."
             }
           ]
         }
@@ -154,15 +194,15 @@ window.REPORT_DATA = {
       "title": "EU 통계발표",
       "items": [
         {
-          "date": "2026-11-27",
-          "tag": "[EU 집행위]",
-          "title": "EU·유로지역 11월 경기심리지수",
+          "date": "2026-11-30",
+          "tag": "[Eurostat]",
+          "title": "2025년 EU 가구의 승용차 이용 현황",
           "bullets": [
             {
-              "text": "11월 경기심리지수는 EU 96.0으로 전월보다 0.5포인트, 유로지역 95.8로 0.7포인트 하락.",
-              "source": "EU 집행위원회",
-              "url": "https://economy-finance.ec.europa.eu/document/download/00980c76-91e9-4843-85b2-51ef1e599368_en?filename=bcs_2026_11_en.pdf",
-              "date": "2026-11-27"
+              "text": "EU 인구의 44.5%는 개인용 승용차 1대, 37.0%는 2대 이상 이용 가구에 거주했으며 무차량 가구 거주 비중은 18.5%.",
+              "source": "Eurostat",
+              "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261130-1",
+              "date": "2026-11-30"
             }
           ],
           "korea": false
@@ -171,8 +211,7 @@ window.REPORT_DATA = {
     }
   ],
   "notes": [
-    "최근 24시간 내 게시 시각까지 확인된 EU 공식 통계 발표는 시간 내 확인 못함. 11월 27일 공표분 보완.",
-    "Politico Europe은 로봇 접근 제한으로 원문 확인 불가.",
-    "최종 저장 시각은 지정 마감(16:32 KST) 이후이며, 기사·발표 수집에는 지정된 16:09 KST 기준을 적용."
+    "아틀라초 배터리 공장 보도 시각은 헝가리 뉴스 집계 서비스 Hírkereső 표기 기준.",
+    "유럽중앙은행 증권 보유 통계는 데이터 포털 접속 오류로 수치 미확인."
   ]
 };
