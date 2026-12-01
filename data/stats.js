@@ -1,5 +1,5 @@
 window.STATS_DATA = {
-  "generatedAt": "2026-11-12T10:06:05+09:00",
+  "generatedAt": "2026-12-01T09:16:32+09:00",
   "country": "헝가리",
   "groups": {
     "growth": "성장·생산",
@@ -73,8 +73,8 @@ window.STATS_DATA = {
       ],
       "source": "Eurostat (namq_10_gdp)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en",
-      "sourceUpdated": "2026-11-11T23:00:00+0100",
-      "fetchedAt": "2026-11-12T10:05:35+09:00",
+      "sourceUpdated": "2026-11-30T23:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:49+09:00",
       "note": "계절·근무일 조정"
     },
     {
@@ -140,8 +140,8 @@ window.STATS_DATA = {
       ],
       "source": "Eurostat (namq_10_gdp)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=en",
-      "sourceUpdated": "2026-11-11T23:00:00+0100",
-      "fetchedAt": "2026-11-12T10:05:36+09:00",
+      "sourceUpdated": "2026-11-30T23:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:49+09:00",
       "note": "계절·근무일 조정"
     },
     {
@@ -151,15 +151,11 @@ window.STATS_DATA = {
       "unit": "%",
       "decimals": 1,
       "freq": "M",
-      "period": "2026-09",
-      "value": 2.1,
-      "prevPeriod": "2026-08",
-      "prevValue": 1.8,
+      "period": "2026-10",
+      "value": 2.4,
+      "prevPeriod": "2026-09",
+      "prevValue": 2.1,
       "series": [
-        [
-          "2024-10",
-          3.4
-        ],
         [
           "2024-11",
           3.9
@@ -251,12 +247,16 @@ window.STATS_DATA = {
         [
           "2026-09",
           2.1
+        ],
+        [
+          "2026-10",
+          2.4
         ]
       ],
       "source": "Eurostat (prc_hicp_minr)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=en",
-      "sourceUpdated": "2026-11-04T11:00:00+0100",
-      "fetchedAt": "2026-11-12T10:05:37+09:00",
+      "sourceUpdated": "2026-11-18T11:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:50+09:00",
       "note": "EU 기준 통합소비자물가지수(HICP) 기준"
     },
     {
@@ -370,8 +370,8 @@ window.STATS_DATA = {
       ],
       "source": "Eurostat (une_rt_m)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=en",
-      "sourceUpdated": "2026-11-05T23:00:00+0100",
-      "fetchedAt": "2026-11-12T10:05:37+09:00",
+      "sourceUpdated": "2026-11-24T11:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:50+09:00",
       "note": "15~74세, 계절조정"
     },
     {
@@ -485,8 +485,8 @@ window.STATS_DATA = {
       ],
       "source": "Eurostat (sts_inpr_m)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=en",
-      "sourceUpdated": "2026-11-11T11:00:00+0100",
-      "fetchedAt": "2026-11-12T10:05:38+09:00",
+      "sourceUpdated": "2026-11-19T11:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:51+09:00",
       "note": "광업·제조업·전기가스(건설 제외), 근무일 조정"
     },
     {
@@ -496,15 +496,11 @@ window.STATS_DATA = {
       "unit": "%",
       "decimals": 2,
       "freq": "D",
-      "period": "2026-10-28",
+      "period": "2026-11-18",
       "value": 5.5,
       "prevPeriod": "2026-08-26 변경 전",
       "prevValue": 5.75,
       "series": [
-        [
-          "2024-11",
-          6.5
-        ],
         [
           "2024-12",
           6.5
@@ -596,12 +592,16 @@ window.STATS_DATA = {
         [
           "2026-10",
           5.5
+        ],
+        [
+          "2026-11",
+          5.5
         ]
       ],
       "source": "BIS 중앙은행 정책금리 (원자료: MNB)",
       "sourceUrl": "https://data.bis.org/topics/CBPOL",
       "sourceUpdated": null,
-      "fetchedAt": "2026-11-12T10:05:43+09:00",
+      "fetchedAt": "2026-12-01T09:15:55+09:00",
       "note": "2026-08-26부터 5.5% 적용(직전 5.75%). BIS 집계 기준일까지 반영",
       "seriesNote": "월말 기준"
     },
@@ -612,10 +612,10 @@ window.STATS_DATA = {
       "unit": "포린트/유로",
       "decimals": 2,
       "freq": "D",
-      "period": "2026-11-11",
-      "value": 365.08,
-      "prevPeriod": "2026-11-10",
-      "prevValue": 362.98,
+      "period": "2026-11-30",
+      "value": 369.65,
+      "prevPeriod": "2026-11-27",
+      "prevValue": 369.73,
       "series": [
         [
           "2025-11",
@@ -667,13 +667,13 @@ window.STATS_DATA = {
         ],
         [
           "2026-11",
-          365.08
+          369.65
         ]
       ],
       "source": "ECB Data Portal (EXR.D.HUF.EUR.SP00.A)",
       "sourceUrl": "https://data.ecb.europa.eu/data/datasets/EXR/EXR.D.HUF.EUR.SP00.A",
       "sourceUpdated": null,
-      "fetchedAt": "2026-11-12T10:05:44+09:00",
+      "fetchedAt": "2026-12-01T09:16:00+09:00",
       "note": "숫자가 클수록 포린트 약세",
       "seriesNote": "월말 기준"
     },
@@ -733,7 +733,7 @@ window.STATS_DATA = {
       "source": "Eurostat (gov_10dd_edpt1)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10dd_edpt1/default/table?lang=en",
       "sourceUpdated": "2026-10-21T11:00:00+0200",
-      "fetchedAt": "2026-11-12T10:05:38+09:00",
+      "fetchedAt": "2026-12-01T09:15:51+09:00",
       "note": "일반정부, 음수는 적자"
     },
     {
@@ -799,8 +799,8 @@ window.STATS_DATA = {
       ],
       "source": "Eurostat (gov_10q_ggdebt)",
       "sourceUrl": "https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=en",
-      "sourceUpdated": "2026-10-21T11:00:00+0200",
-      "fetchedAt": "2026-11-12T10:05:39+09:00",
+      "sourceUpdated": "2026-11-12T23:00:00+0100",
+      "fetchedAt": "2026-12-01T09:15:52+09:00",
       "note": "일반정부 총부채(마스트리히트 기준), 분기"
     },
     {
@@ -859,7 +859,7 @@ window.STATS_DATA = {
       "source": "World Bank WDI (NY.GDP.MKTP.CD)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=HU",
       "sourceUpdated": "2026-11-11",
-      "fetchedAt": "2026-11-12T10:05:45+09:00",
+      "fetchedAt": "2026-12-01T09:16:00+09:00",
       "note": ""
     },
     {
@@ -917,8 +917,8 @@ window.STATS_DATA = {
       ],
       "source": "World Bank WDI (NY.GDP.PCAP.CD)",
       "sourceUrl": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD?locations=HU",
-      "sourceUpdated": "2026-10-08",
-      "fetchedAt": "2026-11-12T10:05:45+09:00",
+      "sourceUpdated": "2026-11-11",
+      "fetchedAt": "2026-12-01T09:16:00+09:00",
       "note": ""
     },
     {
@@ -977,7 +977,7 @@ window.STATS_DATA = {
       "source": "World Bank WDI (SP.POP.TOTL)",
       "sourceUrl": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=HU",
       "sourceUpdated": "2026-11-11",
-      "fetchedAt": "2026-11-12T10:05:45+09:00",
+      "fetchedAt": "2026-12-01T09:16:01+09:00",
       "note": ""
     },
     {
@@ -1016,7 +1016,7 @@ window.STATS_DATA = {
       "source": "UN Comtrade (한국 보고 기준)",
       "sourceUrl": "https://comtradeplus.un.org/",
       "sourceUpdated": null,
-      "fetchedAt": "2026-11-12T10:06:05+09:00",
+      "fetchedAt": "2026-12-01T09:16:32+09:00",
       "note": "한국 기준 통관 통계(UN Comtrade), 억 달러"
     },
     {
@@ -1055,7 +1055,7 @@ window.STATS_DATA = {
       "source": "UN Comtrade (한국 보고 기준)",
       "sourceUrl": "https://comtradeplus.un.org/",
       "sourceUpdated": null,
-      "fetchedAt": "2026-11-12T10:06:05+09:00",
+      "fetchedAt": "2026-12-01T09:16:32+09:00",
       "note": "한국 기준 통관 통계(UN Comtrade), 억 달러"
     },
     {
@@ -1094,7 +1094,7 @@ window.STATS_DATA = {
       "source": "UN Comtrade (한국 보고 기준)",
       "sourceUrl": "https://comtradeplus.un.org/",
       "sourceUpdated": null,
-      "fetchedAt": "2026-11-12T10:06:05+09:00",
+      "fetchedAt": "2026-12-01T09:16:32+09:00",
       "note": "한국 기준 통관 통계(UN Comtrade), 억 달러"
     }
   ],
