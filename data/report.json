@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T16:16:53+09:00",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T16:33:33+09:00",
   "coverage": "최근 24시간 발표 중심",
   "sections": [
     {
@@ -8,77 +8,54 @@
       "title": "정치 및 정부",
       "items": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "헝가리·오스트리아 경제협력 협의",
+          "title": "헝가리, 국가개발기금 조성 구상",
           "bullets": [
             {
-              "text": "헝가리·오스트리아 경제장관의 부다페스트 회담과 분야별 실무그룹 8개 구성.",
-              "source": "MTI",
-              "url": "https://mti.hu/hirek/2026/12/01/kapitany-istvan-uj-szintre-emelkednek-magyar-osztrak-gazdasagi-kapcsolatok",
-              "date": "2026-12-01"
+              "text": "헝가리 정부, 교통·에너지·주거 사업을 위한 수조 포린트 규모 기금의 2027년 출범 추진.",
+              "source": "Blikk",
+              "url": "https://www.blikk.hu/politika/magyar-politika/magyar-peter-new-deal-reszletek-lakossag-megtakaritas-bankok/wlwfe6n",
+              "date": "2026-12-02"
             },
             {
-              "text": "전력망·철도·건설·의료·디지털 분야의 투자 및 사업 협력 논의."
-            }
-          ],
-          "sources": [
-            {
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/kapitany-istvan-hattmannsdorf-ausztria-magyarorszag",
-              "date": "2026-12-01"
-            },
-            {
-              "source": "Origo",
-              "url": "https://www.origo.hu/belpol/2026/12/orban-viktor-osztrak-delegacio-erkezese-reakcio",
-              "date": "2026-12-01"
+              "text": "은행을 통해 가계저축을 유치하고 비과세와 국가보증을 적용하는 방안 검토."
             }
           ]
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "헝가리 소매 마진 상한 12월 8일 폐지",
+          "title": "헝가리, 개헌 절차 의견수렴 예고",
           "bullets": [
             {
-              "text": "11월 30일 공포된 법 개정에 따라 일부 식품·생활용품의 소매 마진 상한을 12월 8일 폐지.",
-              "source": "Origo",
-              "url": "https://www.origo.hu/itthon/2026/12/arresstop-megszunes-pontos-datum",
-              "date": "2026-12-01"
-            },
-            {
-              "text": "폐지 대상은 지정 식품의 마진 10% 상한과 지정 생활용품의 15% 상한."
+              "text": "머저르 페테르 총리, 개헌 절차와 범위를 정하는 법안의 금주 중 공개 의견수렴 예고.",
+              "source": "Infostart",
+              "url": "https://infostart.hu/belfold/2026/12/02/bejelentes-indul-az-alkotmanyozas-folyamata",
+              "date": "2026-12-02"
             }
           ]
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "헝가리 일부 여객철도 운영 경쟁입찰 예고",
+          "title": "헝가리 정부, 예산안 심의 임시국회 요청",
           "bullets": [
             {
-              "text": "헝가리, 일부 광역철도·인터시티 노선 운영권 3개 사업의 경쟁입찰 사전공고 공개.",
-              "source": "Pénzcentrum",
-              "url": "https://www.penzcentrum.hu/utazas/20261201/vitezy-david-nagy-bejelentest-tett-teljesen-uj-vonatszerelvenyek-erkeznek-jelentos-jaratsurites-varhato-1210048",
-              "date": "2026-12-01"
-            },
-            {
-              "text": "운영 입찰은 이르면 2027년 말, 신규 열차는 2030~2031년 순차 투입 계획."
+              "text": "헝가리 정부, 2027년 예산안과 공영매체 재원 개편 관련 수정안 심의를 위해 12월 7일 임시국회 소집 요청.",
+              "source": "24.hu",
+              "url": "https://24.hu/belfold/2026/12/02/rendkivuli-ules-jovo-het-ruff-balint/",
+              "date": "2026-12-02"
             }
           ],
           "sources": [
             {
-              "source": "Magyar Nemzet",
-              "url": "https://magyarnemzet.hu/gazdasag/2026/12/megnyilik-a-vasuti-szemelyszallitasi-piac-magancegek-is-uzemeltethetnek-hev-es-intercity-jaratokat",
-              "date": "2026-12-01"
-            },
-            {
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/unios-forrasok/20261201/versenyben-valasztjak-ki-az-uj-hev-ek-es-intercity-vonatok-uzemeltetoit-15-evre-szolo-bizniszt-keszit-elo-a-kormany-880360",
-              "date": "2026-12-01"
+              "source": "Mfor",
+              "url": "https://mfor.hu/cikkek/kozelet/a-koltsegvetes-es-a-kozmedia-finanszirozasa-miatt-is-rendkivuli-ulest-kezdemenyez-a-kormany.html",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -89,78 +66,81 @@
       "title": "경제 및 산업",
       "items": [
         {
-          "date": "2026-12-01",
-          "tag": "[통계]",
-          "korea": false,
-          "title": "헝가리 3분기 GDP 전년비 1.5% 증가",
+          "date": "2026-12-02",
+          "tag": "[한국기업]",
+          "korea": true,
+          "title": "SK온 코마롬 공장, 폭스바겐 추가 수주 보도",
           "bullets": [
             {
-              "text": "통계청 2차 추계 결과, 3분기 GDP는 전년 동기 대비 1.5%, 계절조정 전분기 대비 0.4% 증가.",
-              "source": "헝가리 중앙통계청(KSH)",
-              "url": "https://www.ksh.hu/en/first-releases/gdp/egdp2609.html",
-              "date": "2026-12-01"
+              "text": "SK온, 폭스바겐그룹 전기차용 배터리 추가 수주 보도.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261202/nagy-megrendelest-kaphatott-a-volkswagentol-az-egyik-magyar-akkumulatorgyar-880900",
+              "date": "2026-12-02"
             },
             {
-              "text": "전분기 대비 증가율은 속보치보다 0.3%p 상향, 전년 동기 대비 원계열 증가율은 유지."
-            }
-          ],
-          "sources": [
-            {
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261201/nagy-meglepetes-a-magyar-gdp-novekedesben-880308",
-              "date": "2026-12-01"
+              "text": "같은 보도에 따르면 코마롬 2공장 가동률은 80% 상회."
             }
           ]
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "헝가리 중앙은행, MBH 자본완충률 인상",
+          "title": "헝가리 총리·BYD, 버스공장 증설 협의",
           "bullets": [
             {
-              "text": "중앙은행, 2027년 1월부터 MBH은행그룹의 시스템 중요도에 따른 자본완충률을 0.25%p 높여 1.25% 적용.",
-              "source": "Világgazdaság",
-              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/tokepufferr-mnb-uj-szamitasi-modszer-nagybankok-mbh",
-              "date": "2026-12-01"
-            }
-          ],
-          "sources": [
-            {
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/bank/20261201/az-eddiginel-nagyobb-tokepuffert-ir-elo-az-mbh-banknal-a-mnb-880492",
-              "date": "2026-12-01"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리 11월 주택 거래 29.7% 감소",
-          "bullets": [
-            {
-              "text": "두나하우스 추산 11월 주택 거래 약 9,300건으로 전월 대비 29.7%, 전년 동월 대비 19.3% 감소.",
-              "source": "Portfolio",
-              "url": "https://www.portfolio.hu/ingatlan/20261201/vegleg-lezarult-az-otthon-start-korszak-a-magyar-lakaspiacon-megerkeztek-a-legfrissebb-adatok-880490",
-              "date": "2026-12-01"
+              "text": "머저르 페테르 총리와 BYD 왕촨푸 회장, 코마롬 전기버스 공장 생산능력 확대 협의.",
+              "source": "Infostart",
+              "url": "https://infostart.hu/belfold/2026/12/02/magyar-peter-fogadta-a-byd-vezetoit",
+              "date": "2026-12-02"
             },
             {
-              "text": "11월 주택담보대출 신규 계약액은 전월 대비 2.2% 늘어난 2,300억 포린트로 추산."
+              "text": "총리는 세게드 전기차 공장의 2027년 가동과 연산 30만 대 계획 재확인."
             }
           ]
         },
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "국영 에너지사 MVM 가스요금 계좌 변경",
+          "title": "헝가리, 송전망 현대화 금융계약 체결",
           "bullets": [
             {
-              "text": "MVM 넥스트가 가스요금 개별 송금 고객에게 납부 계좌를 MBH은행에서 에르스테은행으로 변경한다고 통지.",
-              "source": "444",
-              "url": "https://444.hu/2026/12/01/bankot-valt-az-allami-tulajdonu-mvm-meszaros-lorinc-mbh-ja-fajsulyos-ugyfelnek-mondhat-bucsut",
-              "date": "2026-12-01"
+              "text": "유럽투자은행(EIB), 헝가리 송전망 현대화에 2억 3,000만 유로 규모 금융계약 체결.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/bank/20261202/900-millio-euroval-szall-be-az-eib-a-magyar-energetikai-fejlesztesekbe-880844",
+              "date": "2026-12-02"
+            },
+            {
+              "text": "이 중 8,000만 유로는 데브레첸·니레지하저 지역 송전 인프라 확충에 투입 예정."
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 중앙은행, 11월 금리 의사록 공개",
+          "bullets": [
+            {
+              "text": "11월 17일 회의에서 위원 7명은 기준금리 5.50% 동결, 3명은 5.25% 인하에 투표.",
+              "source": "헝가리 중앙은행(MNB)",
+              "url": "https://www.mnb.hu/letoltes/en-roviditett-jegyzokonyv-a-monetaris-tanacs-2026-november-17-i-uleserol.pdf",
+              "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리, 팍스 2 원전 실사 내년 초 마무리 전망",
+          "bullets": [
+            {
+              "text": "헝가리 경제·에너지 장관, 2027년 초 팍스 2 원전 실사를 마친 뒤 사업 지속 여부를 결정한다는 방침 공개.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261202/kapitany-istvan-marad-a-kulonado-jovo-ev-elejen-zarulhat-le-paks-ii-atvilagitasa-880706",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -171,53 +151,19 @@
       "title": "EU 경제통상 이슈",
       "items": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "EU 포장재 현지 대리인 의무 완화 잠정 합의",
+          "title": "EU 차량검사·등록 규정 개정 잠정 합의",
           "bullets": [
             {
-              "text": "EU 이사회·유럽의회, 타 회원국에 공급하는 포장재가 연 1톤 미만인 역내 생산자의 현지 대리인 지정 면제에 잠정 합의.",
+              "text": "EU 이사회와 유럽의회, 차량 정기·도로변 검사와 등록정보 교환 규정 개정에 잠정 합의.",
               "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/simplification-council-and-parliament-strike-deal-to-cut-red-tape-for-small-packaging-producers/",
-              "date": "2026-12-01"
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+              "date": "2026-12-02"
             },
             {
-              "text": "원칙적으로 2032년 1월 1일까지 면제하며, 양 기관의 정식 채택 절차가 남은 상태."
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "tag": "",
-          "korea": false,
-          "title": "EU 2GHz 위성통신 규정 이사회 협상안 채택",
-          "bullets": [
-            {
-              "text": "EU 이사회, 집행위가 2GHz 이동위성통신 사업자를 선정하고 회원국이 주파수 사용권을 부여하는 협상안 채택.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/mobile-satellite-services-council-position-further-strengthens-eu-connectivity-and-security/",
-              "date": "2026-12-01"
-            },
-            {
-              "text": "사업자는 연속 서비스 개시 후 5년 내 각 회원국 인구 95% 이상과 육지 면적 90% 초과를 연결할 의무."
-            }
-          ]
-        },
-        {
-          "date": "2026-12-01",
-          "tag": "[CBAM]",
-          "korea": false,
-          "title": "EU 탄소국경조정제 적용 확대 잠정 합의",
-          "bullets": [
-            {
-              "text": "EU 이사회·유럽의회, 철강·알루미늄 등 가공품 417개를 2028년 1월부터 포함하는 데 잠정 합의.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/carbon-border-adjustment-mechanism-council-and-parliament-strike-deal-on-stronger-rules/",
-              "date": "2026-12-01"
-            },
-            {
-              "text": "2028년 7월부터 CBAM 적용 품목의 원격 판매 시 거래 금액에 관계없이 판매자가 인증서를 제출하는 방안."
+              "text": "전기차 고전압 부품 검사 신설과 모바일 차량등록증 기본화를 담았으며 양 기관의 정식 채택 절차 예정."
             }
           ]
         },
@@ -225,16 +171,27 @@
           "date": "2026-12-02",
           "tag": "",
           "korea": false,
-          "title": "EU 역내외 에너지망 규정 개정 잠정 합의",
+          "title": "EU 이사회, 외국 정부 대리 로비 규제 협상안 채택",
           "bullets": [
             {
-              "text": "EU 이사회·유럽의회, 국경 간 전력·수소·가스망의 계획과 비용 분담을 담은 규정 개정안에 잠정 합의.",
+              "text": "EU 이사회, 비회원국 정부를 대리해 로비하는 개인·단체의 등록과 주요 정보 공개를 담은 협상안 채택.",
               "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/transparency-of-interest-representation-council-agrees-position-to-harmonise-rules-on-foreign-lobbying-campaigns/",
               "date": "2026-12-02"
-            },
+            }
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "tag": "",
+          "korea": false,
+          "title": "EU 일반법원, 배출권 무상할당 기준 초과 판정 일부 취소",
+          "bullets": [
             {
-              "text": "국경 간 전력망 병목 완화에 배정할 혼잡수입 비율을 2028년 10%에서 2032년 30%로 상향하는 방안."
+              "text": "EU 일반법원, 2026~2030년 배출권 무상할당과 관련해 독일 내 일부 화학시설의 기준 초과를 판단한 집행위 결정 일부 취소.",
+              "source": "EU 사법재판소",
+              "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf",
+              "date": "2026-12-02"
             }
           ]
         }
@@ -245,15 +202,29 @@
       "title": "EU 통계발표",
       "items": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-02",
           "tag": "[Eurostat]",
-          "title": "유로지역 11월 소비자물가 속보",
+          "title": "유로지역 10월 실업률",
           "bullets": [
             {
-              "text": "11월 물가 전년 동월 대비 3.7% 상승(10월 4.0%), 전월 대비 0.6% 하락, 에너지 전년 동월 대비 18.1% 상승.",
+              "text": "유로지역 실업률 6.6%로 전월 6.5%에서 상승, EU 실업률 6.2%로 전월과 동일.",
               "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap",
-              "date": "2026-12-01"
+              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
+              "date": "2026-12-02"
+            }
+          ],
+          "korea": false
+        },
+        {
+          "date": "2026-12-02",
+          "tag": "[ECB]",
+          "title": "유로지역 10월 은행 대출금리",
+          "bullets": [
+            {
+              "text": "신규 기업대출 종합금리는 3.91%로 전월과 비슷했고, 주택구입 대출금리는 0.09%p 오른 3.71%를 기록.",
+              "source": "유럽중앙은행(ECB)",
+              "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
+              "date": "2026-12-02"
             }
           ],
           "korea": false
@@ -262,7 +233,7 @@
     }
   ],
   "notes": [
-    "수집 구간에 게시 시각까지 확인된 헝가리 진출 한국 기업의 신규 동향 없음.",
-    "HVG의 메르세데스 배터리 조달 기사 원문 접속 불가."
+    "유로지역 10월 산업생산자물가 발표 원문과 실제 게시 시각 미확인.",
+    "디일렉 및 더투데이 일부 배터리 기사 원문 접속 불가."
   ]
 }
