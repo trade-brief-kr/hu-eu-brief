@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generatedAt": "2026-12-03T16:33:33+09:00",
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T16:14:23+09:00",
   "coverage": "최근 24시간 발표 중심",
   "sections": [
     {
@@ -8,54 +8,63 @@
       "title": "정치 및 정부",
       "items": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "tag": "",
           "korea": false,
-          "title": "헝가리, 국가개발기금 조성 구상",
+          "title": "헝가리 헌재, 국가자산 보호법 일부 위헌 결정",
           "bullets": [
             {
-              "text": "헝가리 정부, 교통·에너지·주거 사업을 위한 수조 포린트 규모 기금의 2027년 출범 추진.",
-              "source": "Blikk",
-              "url": "https://www.blikk.hu/politika/magyar-politika/magyar-peter-new-deal-reszletek-lakossag-megtakaritas-bankok/wlwfe6n",
-              "date": "2026-12-02"
-            },
-            {
-              "text": "은행을 통해 가계저축을 유치하고 비과세와 국가보증을 적용하는 방안 검토."
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리, 개헌 절차 의견수렴 예고",
-          "bullets": [
-            {
-              "text": "머저르 페테르 총리, 개헌 절차와 범위를 정하는 법안의 금주 중 공개 의견수렴 예고.",
-              "source": "Infostart",
-              "url": "https://infostart.hu/belfold/2026/12/02/bejelentes-indul-az-alkotmanyozas-folyamata",
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리 정부, 예산안 심의 임시국회 요청",
-          "bullets": [
-            {
-              "text": "헝가리 정부, 2027년 예산안과 공영매체 재원 개편 관련 수정안 심의를 위해 12월 7일 임시국회 소집 요청.",
-              "source": "24.hu",
-              "url": "https://24.hu/belfold/2026/12/02/rendkivuli-ules-jovo-het-ruff-balint/",
-              "date": "2026-12-02"
+              "text": "대통령이 서명 전 심사를 청구한 국가자산 보호법의 일부 조항에 헌법재판소가 위헌 판단.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261203/elkaszalta-a-tisza-torvenymodositasat-az-alkotmanybirosag-880992",
+              "date": "2026-12-03"
             }
           ],
           "sources": [
             {
-              "source": "Mfor",
-              "url": "https://mfor.hu/cikkek/kozelet/a-koltsegvetes-es-a-kozmedia-finanszirozasa-miatt-is-rendkivuli-ulest-kezdemenyez-a-kormany.html",
-              "date": "2026-12-02"
+              "source": "Magyar Nemzet",
+              "url": "https://magyarnemzet.hu/belfold/2026/12/alkotmanybirosag-tisza-kormany-vagyonvedelmi-torveny",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "tag": "[EU–헝가리]",
+          "korea": false,
+          "title": "헝가리, EU 이주·난민 대체 지원 약속",
+          "bullets": [
+            {
+              "text": "헝가리 정부, EU의 2027년 이주·난민 분담에 996만 유로 상당의 대체 지원 약속.",
+              "source": "EU 이사회",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/03/pact-on-migration-and-asylum-council-agrees-on-solidarity-contributions-for-2027/",
+              "date": "2026-12-03"
+            }
+          ],
+          "sources": [
+            {
+              "source": "Telex",
+              "url": "https://telex.hu/kulfold/2026/12/03/eu-europai-unio-tanacsa-menekultugyi-csomag-szolidaritas-alternativ-intezkedes",
+              "date": "2026-12-03"
+            },
+            {
+              "source": "444",
+              "url": "https://444.hu/2026/12/03/kozel-tizmillio-euro-erteku-segitseget-ajanlott-fel-magyarorszag-az-eu-migracios-alapjaba-menedekkeroket-viszont-nem-vesz-at",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "tag": "",
+          "korea": false,
+          "title": "헝가리 티서당, 경쟁당국 개편안 발의",
+          "bullets": [
+            {
+              "text": "티서당 의원들, 경제경쟁청을 3인 지도부 체제로 개편하고 현 청장 임기를 종료하는 법안 발의.",
+              "source": "444",
+              "url": "https://444.hu/2026/12/03/levaltana-a-tisza-a-gazdasagi-versenyhivatal",
+              "date": "2026-12-03"
             }
           ]
         }
@@ -66,81 +75,64 @@
       "title": "경제 및 산업",
       "items": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "tag": "[한국기업]",
           "korea": true,
-          "title": "SK온 코마롬 공장, 폭스바겐 추가 수주 보도",
+          "title": "헝가리 배터리 규제 강화에 한국 업계 우려",
           "bullets": [
             {
-              "text": "SK온, 폭스바겐그룹 전기차용 배터리 추가 수주 보도.",
+              "text": "헝가리의 환경 점검과 벌금 강화로 한국 배터리 업계에서 후속 투자 여건에 대한 우려 제기.",
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261202/nagy-megrendelest-kaphatott-a-volkswagentol-az-egyik-magyar-akkumulatorgyar-880900",
-              "date": "2026-12-02"
+              "url": "https://www.portfolio.hu/gazdasag/20261203/aggodnak-a-magyarorszagi-akkugyartok-a-kormany-kemenykedese-miatt-880968",
+              "date": "2026-12-03"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "tag": "[재정]",
+          "korea": false,
+          "title": "헝가리 11월 중앙재정 적자 6,729억 포린트",
+          "bullets": [
+            {
+              "text": "헝가리 재무부 집계 11월 중앙재정 적자는 6,729억 포린트로 전년 동월보다 2,701억 포린트 증가.",
+              "source": "Portfolio",
+              "url": "https://www.portfolio.hu/gazdasag/20261203/jelentos-hianyt-produkalt-a-koltsegvetes-881004",
+              "date": "2026-12-03"
             },
             {
-              "text": "같은 보도에 따르면 코마롬 2공장 가동률은 80% 상회."
+              "text": "1~11월 누적 적자는 6조 1,354억 포린트로, EU 회복기금 사업 선지급액 2조 1,869억 포린트 포함.",
+              "source": "Világgazdaság",
+              "url": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/koltsegvetes-hianya-magyarorszag-tulzottdeficit",
+              "date": "2026-12-03"
             }
           ]
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "tag": "",
           "korea": false,
-          "title": "헝가리 총리·BYD, 버스공장 증설 협의",
+          "title": "보이젠, 니레지하저 전기차 부품 공장 재가동",
           "bullets": [
             {
-              "text": "머저르 페테르 총리와 BYD 왕촨푸 회장, 코마롬 전기버스 공장 생산능력 확대 협의.",
-              "source": "Infostart",
-              "url": "https://infostart.hu/belfold/2026/12/02/magyar-peter-fogadta-a-byd-vezetoit",
-              "date": "2026-12-02"
-            },
-            {
-              "text": "총리는 세게드 전기차 공장의 2027년 가동과 연산 30만 대 계획 재확인."
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리, 송전망 현대화 금융계약 체결",
-          "bullets": [
-            {
-              "text": "유럽투자은행(EIB), 헝가리 송전망 현대화에 2억 3,000만 유로 규모 금융계약 체결.",
+              "text": "독일 보이젠, 헝가리 당국의 생산 중단 조치 해제에 따라 니레지하저 공장을 제한 조건 아래 재가동.",
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/bank/20261202/900-millio-euroval-szall-be-az-eib-a-magyar-energetikai-fejlesztesekbe-880844",
-              "date": "2026-12-02"
-            },
-            {
-              "text": "이 중 8,000만 유로는 데브레첸·니레지하저 지역 송전 인프라 확충에 투입 예정."
+              "url": "https://www.portfolio.hu/uzlet/20261203/ujraindult-a-gyartas-a-nyiregyhazi-autoipari-gyarban-881150",
+              "date": "2026-12-03"
             }
           ]
         },
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "tag": "",
           "korea": false,
-          "title": "헝가리 중앙은행, 11월 금리 의사록 공개",
+          "title": "에르스테, 헝가리 내년 성장률 2.2% 전망",
           "bullets": [
             {
-              "text": "11월 17일 회의에서 위원 7명은 기준금리 5.50% 동결, 3명은 5.25% 인하에 투표.",
-              "source": "헝가리 중앙은행(MNB)",
-              "url": "https://www.mnb.hu/letoltes/en-roviditett-jegyzokonyv-a-monetaris-tanacs-2026-november-17-i-uleserol.pdf",
-              "date": "2026-12-02"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-02",
-          "tag": "",
-          "korea": false,
-          "title": "헝가리, 팍스 2 원전 실사 내년 초 마무리 전망",
-          "bullets": [
-            {
-              "text": "헝가리 경제·에너지 장관, 2027년 초 팍스 2 원전 실사를 마친 뒤 사업 지속 여부를 결정한다는 방침 공개.",
+              "text": "에르스테 은행, 헝가리 실질 성장률은 올해 1.7%에서 내년 2.2%, 물가상승률은 1.8%에서 3.2%로 상승 전망.",
               "source": "Portfolio",
-              "url": "https://www.portfolio.hu/gazdasag/20261202/kapitany-istvan-marad-a-kulonado-jovo-ev-elejen-zarulhat-le-paks-ii-atvilagitasa-880706",
-              "date": "2026-12-02"
+              "url": "https://www.portfolio.hu/gazdasag/20261203/bemondtak-meddig-erosodhet-a-forint-es-mikor-jon-a-dragulas-880990",
+              "date": "2026-12-03"
             }
           ]
         }
@@ -152,46 +144,63 @@
       "items": [
         {
           "date": "2026-12-02",
-          "tag": "",
+          "tag": "[에너지]",
           "korea": false,
-          "title": "EU 차량검사·등록 규정 개정 잠정 합의",
+          "title": "EU 이사회·의회, 국경 간 에너지망 개정 잠정 합의",
           "bullets": [
             {
-              "text": "EU 이사회와 유럽의회, 차량 정기·도로변 검사와 등록정보 교환 규정 개정에 잠정 합의.",
+              "text": "EU 이사회·의회, 2032년까지 송전망 혼잡 수입의 30%를 국경 간 혼잡 완화 사업에 배정하기로 잠정 합의.",
               "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/roadworthiness-package-council-and-parliament-agree-on-updated-eu-rules-on-inspections-of-vehicles-and-their-registration/",
+              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/grids-package-eu-set-to-future-proof-its-energy-infrastructure/",
               "date": "2026-12-02"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "tag": "[산업정책]",
+          "korea": true,
+          "title": "EU, 전기차 역내산 우대 범위 이견",
+          "bullets": [
+            {
+              "text": "EU 회원국, 산업가속화법안의 전기차 역내산 우대 기준에 적용할 신뢰 협력국 범위를 두고 이견.",
+              "source": "Reuters",
+              "url": "https://uk.marketscreener.com/news/made-in-or-with-europe-eu-members-are-split-over-trusted-partners-ce7851dddc8bf724",
+              "date": "2026-12-03"
             },
             {
-              "text": "전기차 고전압 부품 검사 신설과 모바일 차량등록증 기본화를 담았으며 양 기관의 정식 채택 절차 예정."
+              "text": "아일랜드 의장국은 한국·일본산 부품을 포함하는 초안을 제시했으며 프랑스는 이에 반대 입장.",
+              "source": "Reuters",
+              "url": "https://uk.marketscreener.com/news/made-in-or-with-europe-eu-members-are-split-over-trusted-partners-ce7851dddc8bf724",
+              "date": "2026-12-03"
             }
           ]
         },
         {
-          "date": "2026-12-02",
-          "tag": "",
+          "date": "2026-12-03",
+          "tag": "[디지털]",
           "korea": false,
-          "title": "EU 이사회, 외국 정부 대리 로비 규제 협상안 채택",
+          "title": "EU 집행위, 메타 사기 광고 대응 미흡 예비 판단",
           "bullets": [
             {
-              "text": "EU 이사회, 비회원국 정부를 대리해 로비하는 개인·단체의 등록과 주요 정보 공개를 담은 협상안 채택.",
-              "source": "EU 이사회",
-              "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/transparency-of-interest-representation-council-agrees-position-to-harmonise-rules-on-foreign-lobbying-campaigns/",
-              "date": "2026-12-02"
+              "text": "EU 집행위, 페이스북·인스타그램의 사기 광고 대응 미흡이 디지털서비스법 위반에 해당한다고 예비 판단.",
+              "source": "El País",
+              "url": "https://elpais.com/tecnologia/2026-12-03/bruselas-acusa-a-meta-de-falta-de-control-sobre-los-anuncios-fraudulentos-en-instagram-y-facebook.html",
+              "date": "2026-12-03"
             }
           ]
         },
         {
-          "date": "2026-12-02",
-          "tag": "",
+          "date": "2026-12-03",
+          "tag": "[통상]",
           "korea": false,
-          "title": "EU 일반법원, 배출권 무상할당 기준 초과 판정 일부 취소",
+          "title": "EU·메르코수르 첫 무역이사회 개최",
           "bullets": [
             {
-              "text": "EU 일반법원, 2026~2030년 배출권 무상할당과 관련해 독일 내 일부 화학시설의 기준 초과를 판단한 집행위 결정 일부 취소.",
-              "source": "EU 사법재판소",
-              "url": "https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf",
-              "date": "2026-12-02"
+              "text": "EU와 메르코수르, 몬테비데오에서 첫 무역이사회를 열고 5월 잠정 적용을 시작한 무역협정 이행을 점검.",
+              "source": "Montevideo Portal",
+              "url": "https://www.montevideo.com.uy/Noticias/-Ha-dejado-de-ser-palabras--los-resultados-de-los-primeros-meses-del-acuerdo-UE-Mercosur-uc984391",
+              "date": "2026-12-03"
             }
           ]
         }
@@ -202,29 +211,15 @@
       "title": "EU 통계발표",
       "items": [
         {
-          "date": "2026-12-02",
+          "date": "2026-12-03",
           "tag": "[Eurostat]",
-          "title": "유로지역 10월 실업률",
+          "title": "유로지역 10월 산업생산자물가",
           "bullets": [
             {
-              "text": "유로지역 실업률 6.6%로 전월 6.5%에서 상승, EU 실업률 6.2%로 전월과 동일.",
+              "text": "유로지역 10월 산업생산자물가 전월 대비 1.7%(9월 2.6%), 전년 동월 대비 13.1% 상승.",
               "source": "Eurostat",
-              "url": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/3-02122026-ap",
-              "date": "2026-12-02"
-            }
-          ],
-          "korea": false
-        },
-        {
-          "date": "2026-12-02",
-          "tag": "[ECB]",
-          "title": "유로지역 10월 은행 대출금리",
-          "bullets": [
-            {
-              "text": "신규 기업대출 종합금리는 3.91%로 전월과 비슷했고, 주택구입 대출금리는 0.09%p 오른 3.71%를 기록.",
-              "source": "유럽중앙은행(ECB)",
-              "url": "https://www.ecb.europa.eu/press/stats/mfi/html/ecb.mir2612~27f1addf40.en.html",
-              "date": "2026-12-02"
+              "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/4-03122026-ap",
+              "date": "2026-12-03"
             }
           ],
           "korea": false
@@ -233,7 +228,7 @@
     }
   ],
   "notes": [
-    "유로지역 10월 산업생산자물가 발표 원문과 실제 게시 시각 미확인.",
-    "디일렉 및 더투데이 일부 배터리 기사 원문 접속 불가."
+    "원문 URL 미확인: Reuters ‘Made in or with Europe? EU members are split over trusted partners’(MarketScreener 재게재 확인).",
+    "헝가리 의회 경쟁법 개정안 원문은 접속 제한으로 444의 발의 보도에서 확인."
   ]
 }
